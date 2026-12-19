@@ -141,3 +141,50 @@
 [00:01:17]   пропущено (история уже есть): 60
 [00:01:17] История: добавлено 0 строк, обновлено 1362, всего ключей 38040
 [00:01:17] Снапшот: 76 инструментов
+[15:33:20] Старт сбора (с историей за год), 2026-12-19 15:33 UTC, бюджет 22 мин
+[15:33:20] Уборка истории: выкинуто 0 строк, осталось 38040
+[15:33:20] Разрешаю 1 id через /coins/list
+[15:33:20]   ADI -> adi-token
+[15:33:35] CoinGecko: получено 42 из 42
+[15:33:35] xStocks: нашлось токенов 36 из 38
+[15:33:35]   лимит запросов, жду 20s
+[15:33:55]   лимит запросов, жду 40s
+[15:34:35] CoinGecko usd: чанк не забрался: HTTP Error 429: Too Many Requests
+[15:34:42]   лимит запросов, жду 20s
+[15:35:11] CoinGecko: получено 0 из 36
+[15:35:11] Yahoo NVDA: HTTP Error 429: Too Many Requests
+[15:36:11]   повтор через 1s после ошибки: <urlopen error timed out>
+[15:37:13]   повтор через 2s после ошибки: <urlopen error timed out>
+[15:38:15] Stooq nvda.us: <urlopen error timed out>
+[15:38:16] Yahoo AAPL: HTTP Error 429: Too Many Requests
+[15:39:17]   повтор через 1s после ошибки: <urlopen error timed out>
+[15:40:18]   повтор через 2s после ошибки: <urlopen error timed out>
+[15:41:20] Stooq aapl.us: <urlopen error timed out>
+[15:41:22] Yahoo MSFT: HTTP Error 429: Too Many Requests
+[15:42:23]   повтор через 1s после ошибки: <urlopen error timed out>
+[15:43:24]   повтор через 2s после ошибки: <urlopen error timed out>
+[15:44:26] Stooq msft.us: <urlopen error timed out>
+[15:44:27] Yahoo GOOGL: HTTP Error 429: Too Many Requests
+[15:45:28]   повтор через 1s после ошибки: <urlopen error timed out>
+[15:46:29]   повтор через 2s после ошибки: <urlopen error timed out>
+[15:47:32] Stooq googl.us: <urlopen error timed out>
+[15:47:33] Yahoo AMZN: HTTP Error 429: Too Many Requests
+[15:48:34]   повтор через 1s после ошибки: <urlopen error timed out>
+[15:49:35]   повтор через 2s после ошибки: <urlopen error timed out>
+[15:50:37] Stooq amzn.us: <urlopen error timed out>
+[15:50:38] Yahoo TSLA: HTTP Error 429: Too Many Requests
+[15:51:39]   повтор через 1s после ошибки: <urlopen error timed out>
+[15:52:40]   повтор через 2s после ошибки: <urlopen error timed out>
+[15:53:43] Stooq tsla.us: <urlopen error timed out>
+[15:53:44]   время вышло, остаток класса equity доберём следующим прогоном
+[15:53:44] Дневные свечи (equity): получено 0 из 29
+[15:53:44]   время вышло, остаток класса etf доберём следующим прогоном
+[15:53:44] Дневные свечи (etf): получено 0 из 14
+[15:53:44]   время вышло, остаток класса commodity доберём следующим прогоном
+[15:53:44] Дневные свечи (commodity): получено 0 из 5
+[15:53:44]   время вышло, остаток класса index доберём следующим прогоном
+[15:53:44] Дневные свечи (index): получено 0 из 4
+[15:53:44] ЦБ РФ: USD/RUB = 83.4458
+[15:53:45] История: добавлено 42 строк, обновлено 0, всего ключей 38082
+[15:53:45] Снапшот: 42 инструментов
+[15:53:45] На догрузку истории времени не осталось, доберём следующим прогоном

@@ -142,3 +142,145 @@
 [00:23:06]   пропущено (история уже есть): 61
 [00:23:06] История: добавлено 0 строк, обновлено 1126, всего ключей 40280
 [00:23:06] Снапшот: 77 инструментов
+[20:59:53] Старт сбора (с историей за год), 2026-12-28 20:59 UTC, бюджет 22 мин
+[20:59:53] Уборка истории: выкинуто 0 строк, осталось 40280
+[20:59:53] Разрешаю 1 id через /coins/list
+[20:59:53]   ADI -> adi-token
+[21:00:10] CoinGecko: получено 42 из 42
+[21:00:10] xStocks: нашлось токенов 36 из 38
+[21:00:32] CoinGecko: получено 35 из 36
+[21:00:32] Yahoo NVDA: HTTP Error 429: Too Many Requests
+[21:00:33]   Stooq nvda.us ответил без данных: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T
+[21:00:34] Yahoo AAPL: HTTP Error 429: Too Many Requests
+[21:00:36]   Stooq aapl.us ответил без данных: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T
+[21:00:37] Yahoo MSFT: HTTP Error 429: Too Many Requests
+[21:00:38]   Stooq msft.us ответил без данных: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T
+[21:00:39] Yahoo GOOGL: HTTP Error 429: Too Many Requests
+[21:00:41]   Stooq googl.us ответил без данных: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T
+[21:00:42] Yahoo AMZN: HTTP Error 429: Too Many Requests
+[21:00:43]   Stooq amzn.us ответил без данных: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T
+[21:00:44] Yahoo TSLA: HTTP Error 429: Too Many Requests
+[21:00:46]   Stooq tsla.us ответил без данных: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T
+[21:00:47] Yahoo AVGO: HTTP Error 429: Too Many Requests
+[21:00:48]   Stooq avgo.us ответил без данных: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T
+[21:00:49] Yahoo TSM: HTTP Error 429: Too Many Requests
+[21:00:50]   Stooq tsm.us ответил без данных: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T
+[21:00:52] Yahoo MU: HTTP Error 429: Too Many Requests
+[21:00:53]   Stooq mu.us ответил без данных: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T
+[21:00:54] Yahoo AMD: HTTP Error 429: Too Many Requests
+[21:00:55]   Stooq amd.us ответил без данных: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T
+[21:00:56] Yahoo MRVL: HTTP Error 429: Too Many Requests
+[21:00:57]   Stooq mrvl.us ответил без данных: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T
+[21:00:59] Yahoo INTC: HTTP Error 429: Too Many Requests
+[21:01:00]   Stooq intc.us ответил без данных: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T
+[21:01:01] Yahoo ORCL: HTTP Error 429: Too Many Requests
+[21:01:02]   Stooq orcl.us ответил без данных: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T
+[21:01:03] Yahoo PLTR: HTTP Error 429: Too Many Requests
+[21:01:05]   Stooq pltr.us ответил без данных: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T
+[21:01:06] Yahoo COIN: HTTP Error 429: Too Many Requests
+[21:01:07]   Stooq coin.us ответил без данных: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T
+[21:01:08] Yahoo HOOD: HTTP Error 429: Too Many Requests
+[21:01:09]   Stooq hood.us ответил без данных: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T
+[21:01:11] Yahoo MSTR: HTTP Error 429: Too Many Requests
+[21:01:12]   Stooq mstr.us ответил без данных: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T
+[21:01:13] Yahoo CRCL: HTTP Error 429: Too Many Requests
+[21:01:14]   Stooq crcl.us ответил без данных: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T
+[21:01:15] Yahoo NBIS: HTTP Error 429: Too Many Requests
+[21:01:16]   Stooq nbis.us ответил без данных: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T
+[21:01:18] Yahoo LLY: HTTP Error 429: Too Many Requests
+[21:01:19]   Stooq lly.us ответил без данных: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T
+[21:01:21] Yahoo UNH: HTTP Error 429: Too Many Requests
+[21:01:22]   Stooq unh.us ответил без данных: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T
+[21:01:23] Yahoo NVO: HTTP Error 429: Too Many Requests
+[21:01:24]   Stooq nvo.us ответил без данных: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T
+[21:01:26] Yahoo XOM: HTTP Error 429: Too Many Requests
+[21:01:27]   Stooq xom.us ответил без данных: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T
+[21:01:28] Yahoo CVX: HTTP Error 429: Too Many Requests
+[21:01:29]   Stooq cvx.us ответил без данных: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T
+[21:01:30] Yahoo V: HTTP Error 429: Too Many Requests
+[21:01:31]   Stooq v.us ответил без данных: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T
+[21:01:33] Yahoo JNJ: HTTP Error 429: Too Many Requests
+[21:01:34]   Stooq jnj.us ответил без данных: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T
+[21:01:35] Yahoo PG: HTTP Error 429: Too Many Requests
+[21:01:36]   Stooq pg.us ответил без данных: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T
+[21:01:37] Yahoo NFLX: HTTP Error 429: Too Many Requests
+[21:01:39]   Stooq nflx.us ответил без данных: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T
+[21:01:40] Дневные свечи (equity): получено 1 из 29
+[21:01:40] Yahoo SPY: HTTP Error 429: Too Many Requests
+[21:01:41]   Stooq spy.us ответил без данных: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T
+[21:01:42] Yahoo QQQ: HTTP Error 429: Too Many Requests
+[21:01:43]   Stooq qqq.us ответил без данных: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T
+[21:01:44] Yahoo VTI: HTTP Error 429: Too Many Requests
+[21:01:46]   Stooq vti.us ответил без данных: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T
+[21:01:47] Yahoo IWM: HTTP Error 429: Too Many Requests
+[21:01:48]   Stooq iwm.us ответил без данных: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T
+[21:01:49] Yahoo IEMG: HTTP Error 429: Too Many Requests
+[21:01:51]   Stooq iemg.us ответил без данных: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T
+[21:01:52] Yahoo SLV: HTTP Error 429: Too Many Requests
+[21:01:53]   Stooq slv.us ответил без данных: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T
+[21:01:54] Yahoo PPLT: HTTP Error 429: Too Many Requests
+[21:01:55]   Stooq pplt.us ответил без данных: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T
+[21:01:56] Yahoo PALL: HTTP Error 429: Too Many Requests
+[21:01:57]   Stooq pall.us ответил без данных: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T
+[21:01:59] Yahoo XLE: HTTP Error 429: Too Many Requests
+[21:02:00]   Stooq xle.us ответил без данных: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T
+[21:02:01] Yahoo XOP: HTTP Error 429: Too Many Requests
+[21:02:02]   Stooq xop.us ответил без данных: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T
+[21:02:03] Yahoo COPX: HTTP Error 429: Too Many Requests
+[21:02:04]   Stooq copx.us ответил без данных: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T
+[21:02:06] Yahoo URA: HTTP Error 429: Too Many Requests
+[21:02:07]   Stooq ura.us ответил без данных: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T
+[21:02:08] Yahoo TQQQ: HTTP Error 429: Too Many Requests
+[21:02:09]   Stooq tqqq.us ответил без данных: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T
+[21:02:11] Yahoo TBLL: HTTP Error 429: Too Many Requests
+[21:02:12]   Stooq tbll.us ответил без данных: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T
+[21:02:13] Дневные свечи (etf): получено 0 из 14
+[21:02:13] Yahoo GC=F: HTTP Error 429: Too Many Requests
+[21:02:14]   Stooq xauusd ответил без данных: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T
+[21:02:16]   Stooq gc.f ответил без данных: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T
+[21:02:17] Yahoo SI=F: HTTP Error 429: Too Many Requests
+[21:02:18]   Stooq xagusd ответил без данных: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T
+[21:02:20]   Stooq si.f ответил без данных: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T
+[21:02:21] Yahoo PL=F: HTTP Error 429: Too Many Requests
+[21:02:22]   Stooq xptusd ответил без данных: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T
+[21:02:24]   Stooq pl.f ответил без данных: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T
+[21:02:25] Yahoo CL=F: HTTP Error 429: Too Many Requests
+[21:02:26]   Stooq cl.f ответил без данных: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T
+[21:02:27] Yahoo BZ=F: HTTP Error 429: Too Many Requests
+[21:02:28]   Stooq cb.f ответил без данных: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T
+[21:02:29] Дневные свечи (commodity): получено 0 из 5
+[21:02:30] Yahoo ^GSPC: HTTP Error 429: Too Many Requests
+[21:02:31]   Stooq ^spx ответил без данных: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T
+[21:02:32] Yahoo ^NDX: HTTP Error 429: Too Many Requests
+[21:03:33]   повтор через 1s после ошибки: <urlopen error timed out>
+[21:04:34]   повтор через 2s после ошибки: <urlopen error timed out>
+[21:05:36] Stooq ^ndx: <urlopen error timed out>
+[21:05:37] Yahoo DX-Y.NYB: HTTP Error 429: Too Many Requests
+[21:06:38]   повтор через 1s после ошибки: <urlopen error timed out>
+[21:07:40]   повтор через 2s после ошибки: <urlopen error timed out>
+[21:08:42] Stooq ^dxy: <urlopen error timed out>
+[21:08:43] Yahoo RUB=X: HTTP Error 429: Too Many Requests
+[21:09:44]   повтор через 1s после ошибки: <urlopen error timed out>
+[21:10:45]   повтор через 2s после ошибки: <urlopen error timed out>
+[21:11:48] Stooq usdrub: <urlopen error timed out>
+[21:11:49] Дневные свечи (index): получено 0 из 4
+[21:11:49] ЦБ РФ: USD/RUB = 81.9726
+[21:11:50] История: добавлено 1 строк, обновлено 77, всего ключей 40281
+[21:11:50] История: добавлено 439 строк, обновлено 1, всего ключей 40720
+[21:11:50] История по акциям и товарам: 440 точек
+[21:11:50] Снапшот: 78 инструментов
+[21:11:50] Догружаю историю, осталось времени 10 мин
+[21:11:50]   история PALLx: 176 точек
+[21:11:57]   история PPLTx: 250 точек
+[21:12:05]   история COPXx: 0 точек
+[21:12:12]   история XLEx: 184 точек
+[21:12:19]   история URAx: 13 точек
+[21:12:26]   история SLVx: 137 точек
+[21:12:34]   история IWMx: 131 точек
+[21:12:41]   лимит запросов, жду 20s
+[21:13:01]   лимит запросов, жду 40s
+[21:13:41]   история XOPx: 18 точек
+[21:13:48]   история TBLLx: 223 точек
+[21:13:55]   пропущено (история уже есть): 61
+[21:13:55] История: добавлено 0 строк, обновлено 1132, всего ключей 40720
+[21:13:55] Снапшот: 78 инструментов

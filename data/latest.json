@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T18:34:01+00:00",
+ "generated_at": "2026-12-30T01:41:48+00:00",
  "usdrub": {
   "value": 82.081,
   "previous": 81.9726,
@@ -8,10 +8,10 @@
  "counts": {
   "crypto": 42,
   "wallet_token": 35,
-  "equity": 2,
+  "equity": 0,
   "etf": 0,
   "commodity": 0,
-  "index": 1
+  "index": 0
  },
  "failed": {
   "wallet_token": [
@@ -23,6 +23,7 @@
    "MSFT",
    "GOOGL",
    "AMZN",
+   "TSLA",
    "AVGO",
    "TSM",
    "MU",
@@ -30,6 +31,7 @@
    "MRVL",
    "INTC",
    "ORCL",
+   "PLTR",
    "COIN",
    "HOOD",
    "MSTR",
@@ -72,6 +74,7 @@
   "index": [
    "SPX",
    "NDX",
+   "DXY",
    "USDRUB"
   ]
  },
@@ -82,16 +85,16 @@
    "tier": "core",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 48066,
-   "rub": 3941428,
-   "chg_24h": -0.92686,
-   "chg_7d": 5.9652,
-   "chg_30d": -20.0516,
+   "date": "2026-12-30",
+   "usd": 48122,
+   "rub": 3945924,
+   "chg_24h": -1.75527,
+   "chg_7d": 0.2532,
+   "chg_30d": -19.7101,
    "high_24h": 49237,
-   "low_24h": 47933,
-   "ath_pct": -61.87642,
-   "volume": 21484410234,
+   "low_24h": 47720,
+   "ath_pct": -61.83201,
+   "volume": 19973380292,
    "history": null,
    "source": "coingecko"
   },
@@ -101,16 +104,16 @@
    "tier": "core",
    "wallet": null,
    "wallet_earn": 4.37,
-   "date": "2026-12-29",
-   "usd": 1534.15,
-   "rub": 125800,
-   "chg_24h": -0.48178,
-   "chg_7d": 4.4482,
-   "chg_30d": -7.8228,
+   "date": "2026-12-30",
+   "usd": 1540.46,
+   "rub": 126315,
+   "chg_24h": -2.1145,
+   "chg_7d": -0.3855,
+   "chg_30d": -6.9207,
    "high_24h": 1584.39,
-   "low_24h": 1531.62,
-   "ath_pct": -68.98233,
-   "volume": 6792924715,
+   "low_24h": 1524.05,
+   "ath_pct": -68.85468,
+   "volume": 6436641237,
    "history": null,
    "source": "coingecko"
   },
@@ -120,16 +123,16 @@
    "tier": "cash",
    "wallet": null,
    "wallet_earn": 9.0,
-   "date": "2026-12-29",
-   "usd": 0.999194,
-   "rub": 81.93,
-   "chg_24h": -0.00467,
-   "chg_7d": -0.0034,
-   "chg_30d": -0.0106,
+   "date": "2026-12-30",
+   "usd": 0.999306,
+   "rub": 81.94,
+   "chg_24h": 0.01276,
+   "chg_7d": 0.0175,
+   "chg_30d": -0.0138,
    "high_24h": 0.999391,
    "low_24h": 0.999071,
-   "ath_pct": -24.48056,
-   "volume": 32590818224,
+   "ath_pct": -24.47208,
+   "volume": 31252124185,
    "history": null,
    "source": "coingecko"
   },
@@ -139,16 +142,16 @@
    "tier": "liquid",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 0.746911,
-   "rub": 61.25,
-   "chg_24h": -1.84828,
-   "chg_7d": 1.1186,
-   "chg_30d": -21.1195,
-   "high_24h": 0.774511,
-   "low_24h": 0.745723,
-   "ath_pct": -79.51635,
-   "volume": 931647749,
+   "date": "2026-12-30",
+   "usd": 0.750422,
+   "rub": 61.53,
+   "chg_24h": -2.63213,
+   "chg_7d": -3.6732,
+   "chg_30d": -20.0441,
+   "high_24h": 0.773495,
+   "low_24h": 0.744053,
+   "ath_pct": -79.42006,
+   "volume": 923756618,
    "history": null,
    "source": "coingecko"
   },
@@ -158,16 +161,16 @@
    "tier": "core",
    "wallet": null,
    "wallet_earn": 15.03,
-   "date": "2026-12-29",
-   "usd": 59.03,
-   "rub": 4840.28,
-   "chg_24h": -0.07553,
-   "chg_7d": 3.0107,
-   "chg_30d": -18.061,
+   "date": "2026-12-30",
+   "usd": 59.5,
+   "rub": 4879.27,
+   "chg_24h": -0.69665,
+   "chg_7d": -1.5217,
+   "chg_30d": -16.6405,
    "high_24h": 60.37,
-   "low_24h": 58.92,
-   "ath_pct": -79.87542,
-   "volume": 1360109300,
+   "low_24h": 58.68,
+   "ath_pct": -79.71281,
+   "volume": 1283220142,
    "history": null,
    "source": "coingecko"
   },
@@ -177,16 +180,16 @@
    "tier": "liquid",
    "wallet": null,
    "wallet_earn": 13.65,
-   "date": "2026-12-29",
-   "usd": 0.286422,
-   "rub": 23.49,
-   "chg_24h": 0.97565,
-   "chg_7d": 2.9045,
-   "chg_30d": -4.1875,
-   "high_24h": 0.286707,
-   "low_24h": 0.283793,
-   "ath_pct": -33.58928,
-   "volume": 224542642,
+   "date": "2026-12-30",
+   "usd": 0.285805,
+   "rub": 23.44,
+   "chg_24h": 0.46704,
+   "chg_7d": 0.7089,
+   "chg_30d": -4.409,
+   "high_24h": 0.286813,
+   "low_24h": 0.284362,
+   "ath_pct": -33.73219,
+   "volume": 223850191,
    "history": null,
    "source": "coingecko"
   },
@@ -196,16 +199,16 @@
    "tier": "spec",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 64.85,
-   "rub": 5317.91,
-   "chg_24h": -4.49414,
-   "chg_7d": 0.6453,
-   "chg_30d": -0.4578,
-   "high_24h": 69.42,
-   "low_24h": 64.07,
-   "ath_pct": -33.7989,
-   "volume": 585211279,
+   "date": "2026-12-30",
+   "usd": 65.05,
+   "rub": 5333.86,
+   "chg_24h": -6.13969,
+   "chg_7d": -5.0713,
+   "chg_30d": -1.2732,
+   "high_24h": 69.38,
+   "low_24h": 63.57,
+   "ath_pct": -33.59872,
+   "volume": 867179697,
    "history": null,
    "source": "coingecko"
   },
@@ -215,16 +218,16 @@
    "tier": "spec",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 862.12,
-   "rub": 70694,
-   "chg_24h": 9.19282,
-   "chg_7d": 43.0622,
-   "chg_30d": 15.9704,
-   "high_24h": 879.08,
-   "low_24h": 790.92,
-   "ath_pct": -72.99056,
-   "volume": 778971074,
+   "date": "2026-12-30",
+   "usd": 874.15,
+   "rub": 71679,
+   "chg_24h": 7.29452,
+   "chg_7d": 11.0522,
+   "chg_30d": 15.8682,
+   "high_24h": 883.34,
+   "low_24h": 808.64,
+   "ath_pct": -72.61373,
+   "volume": 849056024,
    "history": null,
    "source": "coingecko"
   },
@@ -234,16 +237,16 @@
    "tier": "liquid",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 395.57,
-   "rub": 32437,
-   "chg_24h": 0.52405,
-   "chg_7d": 6.6476,
-   "chg_30d": -6.2905,
-   "high_24h": 399.12,
+   "date": "2026-12-30",
+   "usd": 398.23,
+   "rub": 32654,
+   "chg_24h": 1.37049,
+   "chg_7d": 5.1004,
+   "chg_30d": -2.4022,
+   "high_24h": 399.75,
    "low_24h": 388.63,
-   "ath_pct": -50.41285,
-   "volume": 46006611,
+   "ath_pct": -50.08035,
+   "volume": 41272048,
    "history": null,
    "source": "coingecko"
   },
@@ -253,16 +256,16 @@
    "tier": "avoid",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 0.04601397,
-   "rub": 3.77,
-   "chg_24h": -2.46887,
-   "chg_7d": -2.8425,
-   "chg_30d": -20.7491,
+   "date": "2026-12-30",
+   "usd": 0.04632047,
+   "rub": 3.8,
+   "chg_24h": -2.19515,
+   "chg_7d": -9.6515,
+   "chg_30d": -19.4682,
    "high_24h": 0.04781332,
-   "low_24h": 0.0458195,
-   "ath_pct": -93.71031,
-   "volume": 338298308,
+   "low_24h": 0.04572989,
+   "ath_pct": -93.66842,
+   "volume": 329628484,
    "history": null,
    "source": "coingecko"
   },
@@ -272,16 +275,16 @@
    "tier": "liquid",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 7.43,
-   "rub": 609.17,
-   "chg_24h": -0.07571,
-   "chg_7d": -1.3161,
-   "chg_30d": -19.337,
+   "date": "2026-12-30",
+   "usd": 7.41,
+   "rub": 607.34,
+   "chg_24h": -2.04769,
+   "chg_7d": -5.8861,
+   "chg_30d": -18.9806,
    "high_24h": 7.75,
-   "low_24h": 7.4,
-   "ath_pct": -85.90248,
-   "volume": 137729463,
+   "low_24h": 7.34,
+   "ath_pct": -85.94443,
+   "volume": 145230506,
    "history": null,
    "source": "coingecko"
   },
@@ -291,16 +294,16 @@
    "tier": "liquid",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 0.122181,
-   "rub": 10.02,
-   "chg_24h": -0.27563,
-   "chg_7d": -0.6917,
-   "chg_30d": -16.1082,
+   "date": "2026-12-30",
+   "usd": 0.123246,
+   "rub": 10.11,
+   "chg_24h": -0.23467,
+   "chg_7d": -5.5358,
+   "chg_30d": -14.6635,
    "high_24h": 0.125535,
-   "low_24h": 0.121757,
-   "ath_pct": -96.04198,
-   "volume": 249633337,
+   "low_24h": 0.121344,
+   "ath_pct": -96.00746,
+   "volume": 246455980,
    "history": null,
    "source": "coingecko"
   },
@@ -310,16 +313,16 @@
    "tier": "liquid",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 0.10923,
-   "rub": 8.96,
-   "chg_24h": -0.58257,
-   "chg_7d": -0.9677,
-   "chg_30d": -11.2284,
+   "date": "2026-12-30",
+   "usd": 0.109825,
+   "rub": 9.01,
+   "chg_24h": -1.64695,
+   "chg_7d": -5.0036,
+   "chg_30d": -10.1387,
    "high_24h": 0.112244,
    "low_24h": 0.108446,
-   "ath_pct": -87.52457,
-   "volume": 74059126,
+   "ath_pct": -87.45664,
+   "volume": 78749940,
    "history": null,
    "source": "coingecko"
   },
@@ -329,16 +332,16 @@
    "tier": "liquid",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 179.29,
-   "rub": 14702.16,
-   "chg_24h": -1.1934,
-   "chg_7d": 1.7574,
-   "chg_30d": -15.4437,
+   "date": "2026-12-30",
+   "usd": 178.77,
+   "rub": 14659.13,
+   "chg_24h": -3.65046,
+   "chg_7d": -3.3163,
+   "chg_30d": -15.0947,
    "high_24h": 187.24,
-   "low_24h": 178.94,
-   "ath_pct": -95.26405,
-   "volume": 79275146,
+   "low_24h": 177.84,
+   "ath_pct": -95.2778,
+   "volume": 74064767,
    "history": null,
    "source": "coingecko"
   },
@@ -348,16 +351,16 @@
    "tier": "liquid",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 39.91,
-   "rub": 3272.9,
-   "chg_24h": 0.75379,
-   "chg_7d": -3.9862,
-   "chg_30d": -9.3506,
+   "date": "2026-12-30",
+   "usd": 39.5,
+   "rub": 3238.56,
+   "chg_24h": -0.84616,
+   "chg_7d": -7.4909,
+   "chg_30d": -9.8433,
    "high_24h": 40.48,
-   "low_24h": 39.15,
-   "ath_pct": -90.27126,
-   "volume": 172505590,
+   "low_24h": 39.25,
+   "ath_pct": -90.37311,
+   "volume": 167014811,
    "history": null,
    "source": "coingecko"
   },
@@ -367,16 +370,16 @@
    "tier": "spec",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 2.27,
-   "rub": 185.99,
-   "chg_24h": 6.936,
-   "chg_7d": 9.982,
-   "chg_30d": -23.4828,
-   "high_24h": 2.31,
-   "low_24h": 2.12,
-   "ath_pct": -88.90224,
-   "volume": 306449810,
+   "date": "2026-12-30",
+   "usd": 2.33,
+   "rub": 191.02,
+   "chg_24h": 5.41399,
+   "chg_7d": 4.1342,
+   "chg_30d": -21.2044,
+   "high_24h": 2.36,
+   "low_24h": 2.19,
+   "ath_pct": -88.60187,
+   "volume": 376402369,
    "history": null,
    "source": "coingecko"
   },
@@ -386,16 +389,16 @@
    "tier": "liquid",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 3540.46,
-   "rub": 290318,
-   "chg_24h": -0.94327,
-   "chg_7d": -1.169,
-   "chg_30d": -3.1508,
+   "date": "2026-12-30",
+   "usd": 3530.39,
+   "rub": 289485,
+   "chg_24h": -1.73276,
+   "chg_7d": -1.4201,
+   "chg_30d": -3.8405,
    "high_24h": 3607.41,
-   "low_24h": 3538.85,
-   "ath_pct": -35.68202,
-   "volume": 103652522,
+   "low_24h": 3528.55,
+   "ath_pct": -35.86498,
+   "volume": 113581239,
    "history": null,
    "source": "coingecko"
   },
@@ -405,16 +408,16 @@
    "tier": "spec",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 4.54,
-   "rub": 372.37,
-   "chg_24h": 2.22002,
-   "chg_7d": 8.2921,
-   "chg_30d": -3.2215,
+   "date": "2026-12-30",
+   "usd": 4.56,
+   "rub": 373.89,
+   "chg_24h": -2.46703,
+   "chg_7d": 4.2798,
+   "chg_30d": -1.9111,
    "high_24h": 4.84,
-   "low_24h": 4.43,
-   "ath_pct": -89.89004,
-   "volume": 270989777,
+   "low_24h": 4.49,
+   "ath_pct": -89.84848,
+   "volume": 257054551,
    "history": null,
    "source": "coingecko"
   },
@@ -424,16 +427,16 @@
    "tier": "liquid",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 5.52,
-   "rub": 453.02,
-   "chg_24h": -0.47345,
-   "chg_7d": -0.7797,
-   "chg_30d": -14.9995,
+   "date": "2026-12-30",
+   "usd": 5.51,
+   "rub": 451.78,
+   "chg_24h": -1.99391,
+   "chg_7d": -5.3603,
+   "chg_30d": -13.7871,
    "high_24h": 5.67,
-   "low_24h": 5.52,
-   "ath_pct": -96.18897,
-   "volume": 93277012,
+   "low_24h": 5.48,
+   "ath_pct": -96.19932,
+   "volume": 92604343,
    "history": null,
    "source": "coingecko"
   },
@@ -443,16 +446,16 @@
    "tier": "spec",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 0.547312,
-   "rub": 44.88,
-   "chg_24h": 0.22627,
-   "chg_7d": -0.1121,
-   "chg_30d": -17.2578,
+   "date": "2026-12-30",
+   "usd": 0.550459,
+   "rub": 45.14,
+   "chg_24h": -0.9893,
+   "chg_7d": -4.7021,
+   "chg_30d": -16.0989,
    "high_24h": 0.565571,
-   "low_24h": 0.542442,
-   "ath_pct": -89.76331,
-   "volume": 174913598,
+   "low_24h": 0.543164,
+   "ath_pct": -89.70444,
+   "volume": 175013817,
    "history": null,
    "source": "coingecko"
   },
@@ -462,16 +465,16 @@
    "tier": "spec",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 173.4,
-   "rub": 14218.74,
-   "chg_24h": -0.75304,
-   "chg_7d": 6.7479,
-   "chg_30d": -6.3002,
-   "high_24h": 180.78,
-   "low_24h": 173.04,
-   "ath_pct": -77.11219,
-   "volume": 88519165,
+   "date": "2026-12-30",
+   "usd": 181.6,
+   "rub": 14890.62,
+   "chg_24h": 2.32465,
+   "chg_7d": 7.7853,
+   "chg_30d": -2.601,
+   "high_24h": 180.84,
+   "low_24h": 172.57,
+   "ath_pct": -76.03009,
+   "volume": 96085280,
    "history": null,
    "source": "coingecko"
   },
@@ -481,16 +484,16 @@
    "tier": "liquid",
    "wallet": null,
    "wallet_earn": 12.32,
-   "date": "2026-12-29",
-   "usd": 0.684334,
-   "rub": 56.12,
-   "chg_24h": -2.74192,
-   "chg_7d": -2.7208,
-   "chg_30d": -28.9629,
+   "date": "2026-12-30",
+   "usd": 0.680009,
+   "rub": 55.76,
+   "chg_24h": -3.8677,
+   "chg_7d": -8.6034,
+   "chg_30d": -30.6715,
    "high_24h": 0.712442,
-   "low_24h": 0.685727,
-   "ath_pct": -91.70867,
-   "volume": 29083778,
+   "low_24h": 0.676458,
+   "ath_pct": -91.76108,
+   "volume": 29166702,
    "history": null,
    "source": "coingecko"
   },
@@ -500,16 +503,16 @@
    "tier": "spec",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 0.04493442,
+   "date": "2026-12-30",
+   "usd": 0.04492297,
    "rub": 3.68,
-   "chg_24h": 0.63696,
-   "chg_7d": 2.2335,
-   "chg_30d": -13.9961,
+   "chg_24h": -1.85691,
+   "chg_7d": -3.3898,
+   "chg_30d": -13.8903,
    "high_24h": 0.04671318,
-   "low_24h": 0.04441715,
-   "ath_pct": -92.10609,
-   "volume": 39368468,
+   "low_24h": 0.04457972,
+   "ath_pct": -92.1081,
+   "volume": 36003641,
    "history": null,
    "source": "coingecko"
   },
@@ -519,16 +522,16 @@
    "tier": "avoid",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 3.03e-06,
-   "rub": 0.00024852,
-   "chg_24h": -0.27537,
-   "chg_7d": -1.9951,
-   "chg_30d": -16.4632,
+   "date": "2026-12-30",
+   "usd": 3.06e-06,
+   "rub": 0.00025107,
+   "chg_24h": -0.35269,
+   "chg_7d": -5.8955,
+   "chg_30d": -14.7381,
    "high_24h": 3.12e-06,
-   "low_24h": 3.03e-06,
-   "ath_pct": -96.48245,
-   "volume": 34351865,
+   "low_24h": 3.02e-06,
+   "ath_pct": -96.44624,
+   "volume": 37672194,
    "history": null,
    "source": "coingecko"
   },
@@ -538,16 +541,16 @@
    "tier": "spec",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 0.118135,
-   "rub": 9.69,
-   "chg_24h": -2.81722,
-   "chg_7d": 2.6933,
-   "chg_30d": 19.0521,
+   "date": "2026-12-30",
+   "usd": 0.117269,
+   "rub": 9.62,
+   "chg_24h": -6.21143,
+   "chg_7d": -3.7584,
+   "chg_30d": 17.7196,
    "high_24h": 0.126878,
-   "low_24h": 0.118717,
-   "ath_pct": -92.21621,
-   "volume": 201826699,
+   "low_24h": 0.116123,
+   "ath_pct": -92.27325,
+   "volume": 201308830,
    "history": null,
    "source": "coingecko"
   },
@@ -557,16 +560,16 @@
    "tier": "avoid",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 3.74e-06,
-   "rub": 0.00030653,
-   "chg_24h": 0.99062,
-   "chg_7d": -3.3402,
-   "chg_30d": 7.1447,
+   "date": "2026-12-30",
+   "usd": 3.78e-06,
+   "rub": 0.00031017,
+   "chg_24h": 0.94158,
+   "chg_7d": -5.8019,
+   "chg_30d": 8.8957,
    "high_24h": 3.8e-06,
-   "low_24h": 3.69e-06,
-   "ath_pct": -86.66282,
-   "volume": 131431369,
+   "low_24h": 3.7e-06,
+   "ath_pct": -86.50411,
+   "volume": 140119992,
    "history": null,
    "source": "coingecko"
   },
@@ -576,16 +579,16 @@
    "tier": "spec",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 92.87,
-   "rub": 7615.46,
-   "chg_24h": 0.83901,
-   "chg_7d": 3.7734,
-   "chg_30d": 0.477,
+   "date": "2026-12-30",
+   "usd": 91.48,
+   "rub": 7501.12,
+   "chg_24h": -5.98479,
+   "chg_7d": -1.2437,
+   "chg_30d": -0.0212,
    "high_24h": 99.16,
-   "low_24h": 91.99,
-   "ath_pct": -85.96445,
-   "volume": 123195334,
+   "low_24h": 90.37,
+   "ath_pct": -86.17486,
+   "volume": 125094861,
    "history": null,
    "source": "coingecko"
   },
@@ -595,16 +598,16 @@
    "tier": "avoid",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 0.00340975,
-   "rub": 0.2796,
-   "chg_24h": 7.60433,
-   "chg_7d": 37.774,
-   "chg_30d": 29.5121,
-   "high_24h": 0.00356321,
-   "low_24h": 0.00318061,
-   "ath_pct": -61.33667,
-   "volume": 203054074,
+   "date": "2026-12-30",
+   "usd": 0.00341735,
+   "rub": 0.280216,
+   "chg_24h": -2.49998,
+   "chg_7d": 29.7973,
+   "chg_30d": 27.6532,
+   "high_24h": 0.00355064,
+   "low_24h": 0.00331742,
+   "ath_pct": -61.25048,
+   "volume": 156772658,
    "history": null,
    "source": "coingecko"
   },
@@ -614,16 +617,16 @@
    "tier": "spec",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 0.114355,
-   "rub": 9.38,
-   "chg_24h": 9.59048,
-   "chg_7d": 9.9649,
-   "chg_30d": 43.924,
+   "date": "2026-12-30",
+   "usd": 0.114144,
+   "rub": 9.36,
+   "chg_24h": 5.25194,
+   "chg_7d": 2.3106,
+   "chg_30d": 43.2082,
    "high_24h": 0.116045,
-   "low_24h": 0.103895,
-   "ath_pct": -96.78882,
-   "volume": 92854304,
+   "low_24h": 0.106626,
+   "ath_pct": -96.79475,
+   "volume": 102545480,
    "history": null,
    "source": "coingecko"
   },
@@ -633,16 +636,16 @@
    "tier": "spec",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 0.238016,
-   "rub": 19.52,
-   "chg_24h": -0.86779,
-   "chg_7d": 0.4666,
-   "chg_30d": -1.8087,
+   "date": "2026-12-30",
+   "usd": 0.239698,
+   "rub": 19.65,
+   "chg_24h": -3.06031,
+   "chg_7d": -3.7011,
+   "chg_30d": -0.7231,
    "high_24h": 0.255502,
-   "low_24h": 0.237469,
-   "ath_pct": -97.97272,
-   "volume": 90227159,
+   "low_24h": 0.233594,
+   "ath_pct": -97.95839,
+   "volume": 108666560,
    "history": null,
    "source": "coingecko"
   },
@@ -652,16 +655,16 @@
    "tier": "liquid",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 0.517653,
-   "rub": 42.45,
-   "chg_24h": 0.49904,
-   "chg_7d": -1.1383,
-   "chg_30d": -19.2,
+   "date": "2026-12-30",
+   "usd": 0.519836,
+   "rub": 42.63,
+   "chg_24h": 0.58211,
+   "chg_7d": -6.9558,
+   "chg_30d": -17.6272,
    "high_24h": 0.525342,
-   "low_24h": 0.510298,
-   "ath_pct": -99.05845,
-   "volume": 53522962,
+   "low_24h": 0.512223,
+   "ath_pct": -99.05448,
+   "volume": 52124374,
    "history": null,
    "source": "coingecko"
   },
@@ -671,16 +674,16 @@
    "tier": "spec",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 1.41,
-   "rub": 115.22,
-   "chg_24h": 3.23558,
-   "chg_7d": -0.1796,
-   "chg_30d": -27.3043,
+   "date": "2026-12-30",
+   "usd": 1.42,
+   "rub": 116.15,
+   "chg_24h": 0.55887,
+   "chg_7d": -4.0351,
+   "chg_30d": -26.1984,
    "high_24h": 1.44,
-   "low_24h": 1.36,
-   "ath_pct": -99.79946,
-   "volume": 24048347,
+   "low_24h": 1.39,
+   "ath_pct": -99.79782,
+   "volume": 22407768,
    "history": null,
    "source": "coingecko"
   },
@@ -690,16 +693,16 @@
    "tier": "spec",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 4.61,
-   "rub": 378.05,
-   "chg_24h": -0.65159,
-   "chg_7d": -3.2889,
-   "chg_30d": -19.7652,
+   "date": "2026-12-30",
+   "usd": 4.63,
+   "rub": 379.44,
+   "chg_24h": -1.63701,
+   "chg_7d": -7.3461,
+   "chg_30d": -19.1276,
    "high_24h": 4.77,
-   "low_24h": 4.61,
-   "ath_pct": -97.24068,
-   "volume": 15608441,
+   "low_24h": 4.58,
+   "ath_pct": -97.23048,
+   "volume": 14732076,
    "history": null,
    "source": "coingecko"
   },
@@ -709,16 +712,16 @@
    "tier": "spec",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 0.145333,
-   "rub": 11.92,
-   "chg_24h": 0.66377,
-   "chg_7d": -1.3379,
-   "chg_30d": -48.3828,
+   "date": "2026-12-30",
+   "usd": 0.146795,
+   "rub": 12.04,
+   "chg_24h": -1.00893,
+   "chg_7d": -6.6708,
+   "chg_30d": -47.1724,
    "high_24h": 0.151472,
-   "low_24h": 0.142739,
-   "ath_pct": -93.20924,
-   "volume": 60284533,
+   "low_24h": 0.143927,
+   "ath_pct": -93.14091,
+   "volume": 55632733,
    "history": null,
    "source": "coingecko"
   },
@@ -728,35 +731,16 @@
    "tier": "spec",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 0.09573,
-   "rub": 7.85,
-   "chg_24h": -0.28198,
-   "chg_7d": -4.1462,
-   "chg_30d": -14.8244,
+   "date": "2026-12-30",
+   "usd": 0.094736,
+   "rub": 7.77,
+   "chg_24h": -4.51574,
+   "chg_7d": -12.2733,
+   "chg_30d": -13.8739,
    "high_24h": 0.101012,
-   "low_24h": 0.095609,
-   "ath_pct": -95.99506,
-   "volume": 72494358,
-   "history": null,
-   "source": "coingecko"
-  },
-  "KAS": {
-   "name": "Kaspa",
-   "class": "crypto",
-   "tier": "spec",
-   "wallet": null,
-   "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 0.02187288,
-   "rub": 1.79,
-   "chg_24h": -3.44507,
-   "chg_7d": 5.3822,
-   "chg_30d": -16.1807,
-   "high_24h": 0.02291063,
-   "low_24h": 0.02194323,
-   "ath_pct": -89.45433,
-   "volume": 6383080,
+   "low_24h": 0.093787,
+   "ath_pct": -96.03664,
+   "volume": 70740050,
    "history": null,
    "source": "coingecko"
   },
@@ -766,16 +750,35 @@
    "tier": "spec",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 0.183441,
-   "rub": 15.04,
-   "chg_24h": 1.34671,
-   "chg_7d": -3.3706,
-   "chg_30d": -51.8928,
+   "date": "2026-12-30",
+   "usd": 0.183284,
+   "rub": 15.03,
+   "chg_24h": -1.60739,
+   "chg_7d": -5.8781,
+   "chg_30d": -52.1793,
    "high_24h": 0.191325,
-   "low_24h": 0.180566,
-   "ath_pct": -93.57486,
-   "volume": 10187051,
+   "low_24h": 0.180617,
+   "ath_pct": -93.58035,
+   "volume": 9586032,
+   "history": null,
+   "source": "coingecko"
+  },
+  "KAS": {
+   "name": "Kaspa",
+   "class": "crypto",
+   "tier": "spec",
+   "wallet": null,
+   "wallet_earn": null,
+   "date": "2026-12-30",
+   "usd": 0.02128325,
+   "rub": 1.75,
+   "chg_24h": -6.17139,
+   "chg_7d": -3.5213,
+   "chg_30d": -17.1564,
+   "high_24h": 0.02267643,
+   "low_24h": 0.02129466,
+   "ath_pct": -89.73861,
+   "volume": 7221439,
    "history": null,
    "source": "coingecko"
   },
@@ -785,16 +788,16 @@
    "tier": "spec",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 0.904977,
-   "rub": 74.21,
-   "chg_24h": 0.55346,
-   "chg_7d": 0.7006,
-   "chg_30d": -21.5993,
+   "date": "2026-12-30",
+   "usd": 0.90618,
+   "rub": 74.31,
+   "chg_24h": 0.25831,
+   "chg_7d": -6.4227,
+   "chg_30d": -22.2624,
    "high_24h": 0.915907,
-   "low_24h": 0.895111,
-   "ath_pct": -97.93596,
-   "volume": 17850403,
+   "low_24h": 0.895292,
+   "ath_pct": -97.93322,
+   "volume": 18037651,
    "history": null,
    "source": "coingecko"
   },
@@ -804,16 +807,16 @@
    "tier": "spec",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 0.43448,
-   "rub": 35.63,
-   "chg_24h": 5.27835,
-   "chg_7d": 4.3154,
-   "chg_30d": -14.9243,
+   "date": "2026-12-30",
+   "usd": 0.43295,
+   "rub": 35.5,
+   "chg_24h": 2.1824,
+   "chg_7d": -5.8752,
+   "chg_30d": -15.9708,
    "high_24h": 0.452374,
-   "low_24h": 0.408644,
-   "ath_pct": -99.81655,
-   "volume": 51275353,
+   "low_24h": 0.422599,
+   "ath_pct": -99.81719,
+   "volume": 54053012,
    "history": null,
    "source": "coingecko"
   },
@@ -823,16 +826,16 @@
    "tier": "avoid",
    "wallet": null,
    "wallet_earn": 25.0,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "usd": 6.88,
-   "rub": 563.92,
-   "chg_24h": -0.14425,
-   "chg_7d": -0.8952,
-   "chg_30d": -3.5246,
+   "rub": 564.42,
+   "chg_24h": 0.26344,
+   "chg_7d": -0.9059,
+   "chg_30d": -3.7024,
    "high_24h": 6.9,
-   "low_24h": 6.82,
-   "ath_pct": -22.62484,
-   "volume": 6844186,
+   "low_24h": 6.86,
+   "ath_pct": -22.55478,
+   "volume": 6328779,
    "history": null,
    "source": "coingecko"
   },
@@ -842,16 +845,16 @@
    "tier": "avoid",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 0.760399,
-   "rub": 62.35,
-   "chg_24h": 4.81085,
-   "chg_7d": 7.48,
-   "chg_30d": 5.0533,
+   "date": "2026-12-30",
+   "usd": 0.757599,
+   "rub": 62.12,
+   "chg_24h": -2.02511,
+   "chg_7d": -0.2605,
+   "chg_30d": 6.8048,
    "high_24h": 0.775572,
-   "low_24h": 0.732513,
-   "ath_pct": -98.96446,
-   "volume": 71337424,
+   "low_24h": 0.744794,
+   "ath_pct": -98.96827,
+   "volume": 50730795,
    "history": null,
    "source": "coingecko"
   },
@@ -861,16 +864,16 @@
    "tier": "avoid",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 0.00616042,
-   "rub": 0.505155,
-   "chg_24h": 0.05556,
-   "chg_7d": 2.0602,
-   "chg_30d": -62.6492,
+   "date": "2026-12-30",
+   "usd": 0.00624313,
+   "rub": 0.511925,
+   "chg_24h": -1.52723,
+   "chg_7d": -3.2891,
+   "chg_30d": -59.899,
    "high_24h": 0.00642879,
-   "low_24h": 0.00614824,
-   "ath_pct": -98.14073,
-   "volume": 17228106,
+   "low_24h": 0.00608864,
+   "ath_pct": -98.11577,
+   "volume": 15949537,
    "history": null,
    "source": "coingecko"
   },
@@ -880,35 +883,16 @@
    "tier": "core",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 140.22,
-   "rub": 11498.26,
-   "chg_24h": -0.0899,
-   "chg_7d": 3.7042,
-   "chg_30d": -7.3395,
+   "date": "2026-12-30",
+   "usd": 139.88,
+   "rub": 11469.8,
+   "chg_24h": -1.40246,
+   "chg_7d": 2.907,
+   "chg_30d": -7.5134,
    "high_24h": 143.07,
-   "low_24h": 140.14,
-   "ath_pct": -42.42818,
-   "volume": 5432378,
-   "history": null,
-   "source": "coingecko"
-  },
-  "CRCLx": {
-   "name": "Circle (токен Wallet)",
-   "class": "wallet_token",
-   "tier": "spec",
-   "wallet": null,
-   "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 45.02,
-   "rub": 3692.73,
-   "chg_24h": -2.01253,
-   "chg_7d": 0.104,
-   "chg_30d": -10.5734,
-   "high_24h": 46.8,
-   "low_24h": 45.0,
-   "ath_pct": -82.49249,
-   "volume": 2159903,
+   "low_24h": 139.51,
+   "ath_pct": -42.56671,
+   "volume": 6863577,
    "history": null,
    "source": "coingecko"
   },
@@ -918,16 +902,35 @@
    "tier": "spec",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 62.28,
-   "rub": 5110.27,
-   "chg_24h": -1.3787,
-   "chg_7d": 7.4588,
-   "chg_30d": -23.695,
+   "date": "2026-12-30",
+   "usd": 62.85,
+   "rub": 5152.96,
+   "chg_24h": -2.3283,
+   "chg_7d": -1.12,
+   "chg_30d": -23.5415,
    "high_24h": 65.4,
-   "low_24h": 61.85,
-   "ath_pct": -86.52873,
-   "volume": 953827,
+   "low_24h": 61.36,
+   "ath_pct": -86.40564,
+   "volume": 1045812,
+   "history": null,
+   "source": "coingecko"
+  },
+  "CRCLx": {
+   "name": "Circle (токен Wallet)",
+   "class": "wallet_token",
+   "tier": "spec",
+   "wallet": null,
+   "wallet_earn": null,
+   "date": "2026-12-30",
+   "usd": 45.03,
+   "rub": 3694.6,
+   "chg_24h": -3.02004,
+   "chg_7d": -5.1897,
+   "chg_30d": -10.1982,
+   "high_24h": 46.8,
+   "low_24h": 44.47,
+   "ath_pct": -82.48783,
+   "volume": 1959390,
    "history": null,
    "source": "coingecko"
   },
@@ -937,16 +940,16 @@
    "tier": "core",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 735.53,
-   "rub": 60302,
-   "chg_24h": -0.22158,
-   "chg_7d": 1.2778,
-   "chg_30d": 0.27,
+   "date": "2026-12-30",
+   "usd": 735.7,
+   "rub": 60328,
+   "chg_24h": -0.23804,
+   "chg_7d": 0.937,
+   "chg_30d": 0.3775,
    "high_24h": 739.07,
-   "low_24h": 735.26,
-   "ath_pct": -6.4339,
-   "volume": 2570507,
+   "low_24h": 734.22,
+   "ath_pct": -6.41265,
+   "volume": 1916395,
    "history": null,
    "source": "coingecko"
   },
@@ -956,16 +959,16 @@
    "tier": "core",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 675.86,
-   "rub": 55407,
-   "chg_24h": 0.07482,
-   "chg_7d": 1.4275,
-   "chg_30d": 3.0608,
+   "date": "2026-12-30",
+   "usd": 674.57,
+   "rub": 55311,
+   "chg_24h": -0.48274,
+   "chg_7d": 0.6862,
+   "chg_30d": 2.9966,
    "high_24h": 680.28,
-   "low_24h": 675.8,
-   "ath_pct": -66.45443,
-   "volume": 602507,
+   "low_24h": 673.42,
+   "ath_pct": -66.5184,
+   "volume": 544372,
    "history": null,
    "source": "coingecko"
   },
@@ -975,16 +978,16 @@
    "tier": "core",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 286.56,
-   "rub": 23474,
-   "chg_24h": -1.36558,
-   "chg_7d": -0.6104,
-   "chg_30d": 2.4624,
-   "high_24h": 291.38,
-   "low_24h": 285.11,
-   "ath_pct": -29.8172,
-   "volume": 1594998,
+   "date": "2026-12-30",
+   "usd": 284.51,
+   "rub": 23337,
+   "chg_24h": -1.78573,
+   "chg_7d": -2.4975,
+   "chg_30d": 1.5036,
+   "high_24h": 291.22,
+   "low_24h": 283.95,
+   "ath_pct": -30.31826,
+   "volume": 1790419,
    "history": null,
    "source": "coingecko"
   },
@@ -994,16 +997,16 @@
    "tier": "liquid",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 384.68,
-   "rub": 31571,
-   "chg_24h": 0.27403,
-   "chg_7d": -1.0302,
-   "chg_30d": -4.4563,
+   "date": "2026-12-30",
+   "usd": 383.97,
+   "rub": 31485,
+   "chg_24h": -0.31592,
+   "chg_7d": -2.5393,
+   "chg_30d": -5.1929,
    "high_24h": 388.9,
-   "low_24h": 383.59,
-   "ath_pct": -22.52987,
-   "volume": 3433810,
+   "low_24h": 382.63,
+   "ath_pct": -22.67307,
+   "volume": 3714942,
    "history": null,
    "source": "coingecko"
   },
@@ -1013,16 +1016,16 @@
    "tier": "spec",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 57.8,
-   "rub": 4739.34,
-   "chg_24h": 1.69875,
-   "chg_7d": 3.3842,
-   "chg_30d": -0.3918,
+   "date": "2026-12-30",
+   "usd": 57.36,
+   "rub": 4703.15,
+   "chg_24h": -1.56141,
+   "chg_7d": 0.9998,
+   "chg_30d": -0.9251,
    "high_24h": 58.68,
-   "low_24h": 57.29,
-   "ath_pct": -90.50816,
-   "volume": 112480,
+   "low_24h": 56.88,
+   "ath_pct": -90.58039,
+   "volume": 66193,
    "history": null,
    "source": "coingecko"
   },
@@ -1032,16 +1035,16 @@
    "tier": "core",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 343.99,
-   "rub": 28229,
-   "chg_24h": -0.47241,
-   "chg_7d": 0.1294,
-   "chg_30d": -4.8727,
-   "high_24h": 346.21,
+   "date": "2026-12-30",
+   "usd": 344.03,
+   "rub": 28210,
+   "chg_24h": 0.12281,
+   "chg_7d": 0.7284,
+   "chg_30d": -4.355,
+   "high_24h": 345.98,
    "low_24h": 342.82,
-   "ath_pct": -4.85826,
-   "volume": 4928986,
+   "ath_pct": -4.8458,
+   "volume": 4656587,
    "history": null,
    "source": "coingecko"
   },
@@ -1051,16 +1054,16 @@
    "tier": "spec",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 95.77,
-   "rub": 7850.88,
-   "chg_24h": -1.79803,
-   "chg_7d": 2.9545,
-   "chg_30d": -11.1425,
+   "date": "2026-12-30",
+   "usd": 96.27,
+   "rub": 7893.78,
+   "chg_24h": -2.25166,
+   "chg_7d": -3.7237,
+   "chg_30d": -11.0965,
    "high_24h": 99.21,
-   "low_24h": 95.77,
-   "ath_pct": -78.44359,
-   "volume": 4086264,
+   "low_24h": 95.09,
+   "ath_pct": -78.33101,
+   "volume": 4079325,
    "history": null,
    "source": "coingecko"
   },
@@ -1070,35 +1073,16 @@
    "tier": "core",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 272.82,
-   "rub": 22395,
-   "chg_24h": -0.14126,
-   "chg_7d": 0.3832,
-   "chg_30d": 6.1934,
-   "high_24h": 274.57,
+   "date": "2026-12-30",
+   "usd": 274.22,
+   "rub": 22451,
+   "chg_24h": 0.14442,
+   "chg_7d": 0.4033,
+   "chg_30d": 6.7513,
+   "high_24h": 274.49,
    "low_24h": 272.16,
-   "ath_pct": -74.75566,
-   "volume": 1759681,
-   "history": null,
-   "source": "coingecko"
-  },
-  "TQQQx": {
-   "name": "ProShares UltraPro QQQ (токен Wallet)",
-   "class": "wallet_token",
-   "tier": "avoid",
-   "wallet": null,
-   "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 53.45,
-   "rub": 4382.66,
-   "chg_24h": 0.73932,
-   "chg_7d": 4.6256,
-   "chg_30d": 9.9895,
-   "high_24h": 54.31,
-   "low_24h": 53.05,
-   "ath_pct": -77.34805,
-   "volume": 1197.03,
+   "ath_pct": -74.62573,
+   "volume": 1606447,
    "history": null,
    "source": "coingecko"
   },
@@ -1108,16 +1092,35 @@
    "tier": "spec",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 72.2,
-   "rub": 5917.01,
-   "chg_24h": -2.27648,
-   "chg_7d": -1.9995,
-   "chg_30d": 5.0532,
+   "date": "2026-12-30",
+   "usd": 72.19,
+   "rub": 5914.49,
+   "chg_24h": -2.44466,
+   "chg_7d": -6.6089,
+   "chg_30d": 4.5337,
    "high_24h": 74.55,
-   "low_24h": 72.19,
-   "ath_pct": -86.45732,
-   "volume": 1235495,
+   "low_24h": 71.81,
+   "ath_pct": -86.45993,
+   "volume": 1404660,
+   "history": null,
+   "source": "coingecko"
+  },
+  "TQQQx": {
+   "name": "ProShares UltraPro QQQ (токен Wallet)",
+   "class": "wallet_token",
+   "tier": "avoid",
+   "wallet": null,
+   "wallet_earn": null,
+   "date": "2026-12-30",
+   "usd": 52.43,
+   "rub": 4299.21,
+   "chg_24h": -2.62853,
+   "chg_7d": -0.1538,
+   "chg_30d": 7.9042,
+   "high_24h": 54.31,
+   "low_24h": 52.43,
+   "ath_pct": -77.77895,
+   "volume": 1377.45,
    "history": null,
    "source": "coingecko"
   },
@@ -1127,16 +1130,16 @@
    "tier": "core",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 459.79,
-   "rub": 37702,
-   "chg_24h": -1.03683,
-   "chg_7d": 0.4982,
-   "chg_30d": -7.5984,
+   "date": "2026-12-30",
+   "usd": 462.19,
+   "rub": 37896,
+   "chg_24h": -0.71054,
+   "chg_7d": 0.8343,
+   "chg_30d": -6.846,
    "high_24h": 466.12,
-   "low_24h": 459.71,
-   "ath_pct": -40.10332,
-   "volume": 166731,
+   "low_24h": 459.69,
+   "ath_pct": -39.79105,
+   "volume": 794607,
    "history": null,
    "source": "coingecko"
   },
@@ -1146,16 +1149,16 @@
    "tier": "spec",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 480.04,
-   "rub": 39363,
-   "chg_24h": 1.96924,
-   "chg_7d": 1.9999,
-   "chg_30d": 12.7487,
+   "date": "2026-12-30",
+   "usd": 478.64,
+   "rub": 39248,
+   "chg_24h": -1.11755,
+   "chg_7d": -0.167,
+   "chg_30d": 12.2278,
    "high_24h": 488.48,
-   "low_24h": 474.46,
-   "ath_pct": -26.98677,
-   "volume": 119543,
+   "low_24h": 478.35,
+   "ath_pct": -27.19872,
+   "volume": 81263,
    "history": null,
    "source": "coingecko"
   },
@@ -1165,16 +1168,16 @@
    "tier": "liquid",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 399.6,
-   "rub": 32755,
-   "chg_24h": 0.19528,
-   "chg_7d": 4.9321,
-   "chg_30d": 25.4407,
+   "date": "2026-12-30",
+   "usd": 392.75,
+   "rub": 32205,
+   "chg_24h": -1.45001,
+   "chg_7d": 2.6128,
+   "chg_30d": 25.1417,
    "high_24h": 405.01,
-   "low_24h": 395.33,
-   "ath_pct": -21.22859,
-   "volume": 60068,
+   "low_24h": 390.73,
+   "ath_pct": -22.57755,
+   "volume": 54865,
    "history": null,
    "source": "coingecko"
   },
@@ -1184,16 +1187,16 @@
    "tier": "spec",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 159.72,
-   "rub": 13097.08,
-   "chg_24h": 0.40556,
-   "chg_7d": 0.7517,
-   "chg_30d": 14.1347,
+   "date": "2026-12-30",
+   "usd": 159.3,
+   "rub": 13062.64,
+   "chg_24h": 0.14094,
+   "chg_7d": -0.6043,
+   "chg_30d": 13.8438,
    "high_24h": 163.47,
-   "low_24h": 159.06,
-   "ath_pct": -53.86998,
-   "volume": 1253.97,
+   "low_24h": 159.29,
+   "ath_pct": -53.9905,
+   "volume": 1671.61,
    "history": null,
    "source": "coingecko"
   },
@@ -1203,16 +1206,16 @@
    "tier": "spec",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 115.75,
-   "rub": 9491.55,
-   "chg_24h": -1.84347,
-   "chg_7d": -2.1276,
-   "chg_30d": 7.5826,
+   "date": "2026-12-30",
+   "usd": 115.78,
+   "rub": 9494.01,
+   "chg_24h": -2.07103,
+   "chg_7d": -0.7986,
+   "chg_30d": 7.6145,
    "high_24h": 119.84,
-   "low_24h": 115.64,
-   "ath_pct": -66.08773,
-   "volume": 1750.39,
+   "low_24h": 115.63,
+   "ath_pct": -66.07833,
+   "volume": 1873.57,
    "history": null,
    "source": "coingecko"
   },
@@ -1222,16 +1225,16 @@
    "tier": "core",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 363.13,
-   "rub": 29777,
-   "chg_24h": -0.53293,
-   "chg_7d": 0.6121,
-   "chg_30d": -1.2068,
+   "date": "2026-12-30",
+   "usd": 364.43,
+   "rub": 29883,
+   "chg_24h": 0.88215,
+   "chg_7d": -0.3483,
+   "chg_30d": -0.7948,
    "high_24h": 371.53,
    "low_24h": 357.02,
-   "ath_pct": -19.29039,
-   "volume": 19092.86,
+   "ath_pct": -19.00063,
+   "volume": 20766,
    "history": null,
    "source": "coingecko"
   },
@@ -1241,16 +1244,16 @@
    "tier": "liquid",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 37.45,
-   "rub": 3070.95,
-   "chg_24h": -1.00624,
-   "chg_7d": -0.7396,
-   "chg_30d": -6.6311,
-   "high_24h": 38.87,
-   "low_24h": 37.53,
-   "ath_pct": -94.96738,
-   "volume": 4259.29,
+   "date": "2026-12-30",
+   "usd": 37.59,
+   "rub": 3082.35,
+   "chg_24h": -1.78695,
+   "chg_7d": -0.1414,
+   "chg_30d": -5.6698,
+   "high_24h": 38.81,
+   "low_24h": 37.28,
+   "ath_pct": -94.9486,
+   "volume": 4512.83,
    "history": null,
    "source": "coingecko"
   },
@@ -1260,16 +1263,16 @@
    "tier": "liquid",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 1343.14,
-   "rub": 110138,
-   "chg_24h": -0.66931,
-   "chg_7d": 1.6084,
-   "chg_30d": -3.1364,
-   "high_24h": 1353.42,
+   "date": "2026-12-30",
+   "usd": 1350.72,
+   "rub": 110757,
+   "chg_24h": 0.06412,
+   "chg_7d": 2.3323,
+   "chg_30d": -2.9493,
+   "high_24h": 1350.88,
    "low_24h": 1337.19,
-   "ath_pct": -9.70568,
-   "volume": 27573,
+   "ath_pct": -9.19562,
+   "volume": 26524,
    "history": null,
    "source": "coingecko"
   },
@@ -1279,16 +1282,16 @@
    "tier": "cash",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 102.05,
-   "rub": 8368.15,
-   "chg_24h": null,
-   "chg_7d": -3.2652,
-   "chg_30d": -3.6521,
-   "high_24h": 105.77,
+   "date": "2026-12-30",
+   "usd": 102.04,
+   "rub": 8367.19,
+   "chg_24h": -3.04891,
+   "chg_7d": -3.2721,
+   "chg_30d": -3.659,
+   "high_24h": 105.26,
    "low_24h": 102.03,
-   "ath_pct": -76.31693,
-   "volume": 552.67,
+   "ath_pct": -76.31912,
+   "volume": 140.75,
    "history": null,
    "source": "coingecko"
   },
@@ -1298,14 +1301,14 @@
    "tier": "liquid",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "usd": 267.72,
-   "rub": 21953,
-   "chg_24h": 0.00316,
+   "rub": 21952,
+   "chg_24h": 0.00481,
    "chg_7d": 2.4839,
    "chg_30d": -1.0948,
-   "high_24h": 267.73,
-   "low_24h": 267.69,
+   "high_24h": 0.0,
+   "low_24h": 0.0,
    "ath_pct": -66.51066,
    "volume": 491.47,
    "history": null,
@@ -1317,16 +1320,16 @@
    "tier": "liquid",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 163.51,
-   "rub": 13407.9,
-   "chg_24h": -0.57396,
-   "chg_7d": 2.0516,
-   "chg_30d": -0.4637,
-   "high_24h": 163.51,
-   "low_24h": 161.28,
-   "ath_pct": -46.63762,
-   "volume": 1260.09,
+   "date": "2026-12-30",
+   "usd": 164.1,
+   "rub": 13456.02,
+   "chg_24h": 1.65689,
+   "chg_7d": 2.88,
+   "chg_30d": -0.0477,
+   "high_24h": 164.19,
+   "low_24h": 161.51,
+   "ath_pct": -46.44484,
+   "volume": 943.08,
    "history": null,
    "source": "coingecko"
   },
@@ -1336,16 +1339,16 @@
    "tier": "liquid",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 353.23,
-   "rub": 28965,
-   "chg_24h": -0.08028,
-   "chg_7d": 2.3133,
-   "chg_30d": 0.5476,
-   "high_24h": 357.57,
-   "low_24h": 352.75,
-   "ath_pct": -25.22421,
-   "volume": 21705,
+   "date": "2026-12-30",
+   "usd": 353.84,
+   "rub": 29014,
+   "chg_24h": -0.46476,
+   "chg_7d": 1.5026,
+   "chg_30d": 0.9727,
+   "high_24h": 356.22,
+   "low_24h": 352.7,
+   "ath_pct": -25.09453,
+   "volume": 21874,
    "history": null,
    "source": "coingecko"
   },
@@ -1355,16 +1358,16 @@
    "tier": "liquid",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 257.44,
-   "rub": 21110,
-   "chg_24h": 0.08347,
-   "chg_7d": 0.5815,
-   "chg_30d": -8.6228,
+   "date": "2026-12-30",
+   "usd": 257.41,
+   "rub": 21107,
+   "chg_24h": 0.07194,
+   "chg_7d": -1.0915,
+   "chg_30d": -8.6271,
    "high_24h": 258.63,
-   "low_24h": 257.21,
-   "ath_pct": -11.13521,
-   "volume": 279.05,
+   "low_24h": 257.23,
+   "ath_pct": -11.14505,
+   "volume": 107.14,
    "history": null,
    "source": "coingecko"
   },
@@ -1374,16 +1377,16 @@
    "tier": "liquid",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 62.08,
-   "rub": 5090.19,
-   "chg_24h": -1.17512,
-   "chg_7d": 0.3528,
-   "chg_30d": 0.0063,
+   "date": "2026-12-30",
+   "usd": 62.07,
+   "rub": 5089.54,
+   "chg_24h": null,
+   "chg_7d": 0.0911,
+   "chg_30d": 0.0016,
    "high_24h": 62.82,
    "low_24h": 62.06,
-   "ath_pct": -60.45114,
-   "volume": 130.18,
+   "ath_pct": -60.45552,
+   "volume": 77.84,
    "history": null,
    "source": "coingecko"
   },
@@ -1393,16 +1396,16 @@
    "tier": "liquid",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 40.38,
-   "rub": 3311.3,
-   "chg_24h": 0.81754,
-   "chg_7d": 5.3617,
-   "chg_30d": 3.1333,
+   "date": "2026-12-30",
+   "usd": 40.34,
+   "rub": 3307.91,
+   "chg_24h": -0.11062,
+   "chg_7d": 1.7062,
+   "chg_30d": 3.0291,
    "high_24h": 40.41,
-   "low_24h": 40.05,
-   "ath_pct": -59.52208,
-   "volume": 12.85,
+   "low_24h": 40.1,
+   "ath_pct": -59.56232,
+   "volume": 69.23,
    "history": null,
    "source": "coingecko"
   },
@@ -1412,16 +1415,16 @@
    "tier": "liquid",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 443.94,
-   "rub": 36403,
-   "chg_24h": -2.50635,
-   "chg_7d": -1.2986,
-   "chg_30d": -7.5255,
-   "high_24h": 455.35,
-   "low_24h": 440.41,
-   "ath_pct": -99.02634,
-   "volume": 1294.3,
+   "date": "2026-12-30",
+   "usd": 456.18,
+   "rub": 37406,
+   "chg_24h": 3.57176,
+   "chg_7d": 4.3635,
+   "chg_30d": 7.5583,
+   "high_24h": 456.22,
+   "low_24h": 440.45,
+   "ath_pct": -98.99949,
+   "volume": 1333.21,
    "history": null,
    "source": "coingecko"
   },
@@ -1431,16 +1434,16 @@
    "tier": "liquid",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 174.37,
-   "rub": 14298.75,
-   "chg_24h": -0.81884,
-   "chg_7d": 0.1492,
-   "chg_30d": -2.1123,
-   "high_24h": 175.54,
+   "date": "2026-12-30",
+   "usd": 174.91,
+   "rub": 14342.45,
+   "chg_24h": -0.13753,
+   "chg_7d": 0.2244,
+   "chg_30d": -2.1267,
+   "high_24h": 175.18,
    "low_24h": 174.24,
-   "ath_pct": -3.09933,
-   "volume": 12373.04,
+   "ath_pct": -2.80026,
+   "volume": 15092.84,
    "history": null,
    "source": "coingecko"
   },
@@ -1450,35 +1453,16 @@
    "tier": "liquid",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 69.95,
-   "rub": 5735.7,
-   "chg_24h": 1.2846,
-   "chg_7d": -0.1106,
-   "chg_30d": -0.5222,
+   "date": "2026-12-30",
+   "usd": 69.94,
+   "rub": 5734.97,
+   "chg_24h": -0.66402,
+   "chg_7d": 1.0016,
+   "chg_30d": -0.5269,
    "high_24h": 70.42,
-   "low_24h": 69.06,
-   "ath_pct": -57.56335,
-   "volume": 42.63,
-   "history": null,
-   "source": "coingecko"
-  },
-  "PPLTx": {
-   "name": "Platinum ETF (токен Wallet)",
-   "class": "wallet_token",
-   "tier": "spec",
-   "wallet": null,
-   "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 13.02,
-   "rub": 1067.76,
-   "chg_24h": 4.08375,
-   "chg_7d": 9.3296,
-   "chg_30d": 8.7106,
-   "high_24h": 13.02,
-   "low_24h": 12.36,
-   "ath_pct": -99.34893,
-   "volume": 1425.33,
+   "low_24h": 69.93,
+   "ath_pct": -57.56806,
+   "volume": 23.52,
    "history": null,
    "source": "coingecko"
   },
@@ -1488,16 +1472,35 @@
    "tier": "spec",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 161.65,
-   "rub": 13255.07,
-   "chg_24h": null,
-   "chg_7d": 3.3278,
-   "chg_30d": -2.7943,
-   "high_24h": 161.65,
-   "low_24h": 161.62,
-   "ath_pct": -8.92465,
-   "volume": 4.9,
+   "date": "2026-12-30",
+   "usd": 167.97,
+   "rub": 13773.05,
+   "chg_24h": 3.91971,
+   "chg_7d": 7.3704,
+   "chg_30d": 1.0088,
+   "high_24h": 167.98,
+   "low_24h": 161.63,
+   "ath_pct": -5.36341,
+   "volume": 387.29,
+   "history": null,
+   "source": "coingecko"
+  },
+  "PPLTx": {
+   "name": "Platinum ETF (токен Wallet)",
+   "class": "wallet_token",
+   "tier": "spec",
+   "wallet": null,
+   "wallet_earn": null,
+   "date": "2026-12-30",
+   "usd": 12.56,
+   "rub": 1029.87,
+   "chg_24h": 1.20166,
+   "chg_7d": 4.1282,
+   "chg_30d": 4.862,
+   "high_24h": 13.02,
+   "low_24h": 12.41,
+   "ath_pct": -99.37202,
+   "volume": 130.16,
    "history": null,
    "source": "coingecko"
   },
@@ -1507,9 +1510,9 @@
    "tier": "spec",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "usd": 30.52,
-   "rub": 2502.32,
+   "rub": 2502.26,
    "chg_24h": null,
    "chg_7d": -23.235,
    "chg_30d": -38.9535,
@@ -1526,2238 +1529,18 @@
    "tier": "spec",
    "wallet": null,
    "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 17.13,
-   "rub": 1404.26,
-   "chg_24h": 2.09199,
-   "chg_7d": 4.8425,
-   "chg_30d": 5.966,
+   "date": "2026-12-30",
+   "usd": 17.0,
+   "rub": 1394.23,
+   "chg_24h": null,
+   "chg_7d": 4.0809,
+   "chg_30d": 5.2178,
    "high_24h": 17.13,
-   "low_24h": 16.77,
-   "ath_pct": -89.49376,
-   "volume": 220.61,
+   "low_24h": 16.68,
+   "ath_pct": -89.5686,
+   "volume": 88.23,
    "history": null,
    "source": "coingecko"
-  },
-  "TSLA": {
-   "name": "Tesla",
-   "class": "equity",
-   "tier": "liquid",
-   "wallet": "TSLAx",
-   "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 384.7799987792969,
-   "rub": null,
-   "chg_24h": -0.2721374256824616,
-   "chg_7d": -1.7265182658464995,
-   "chg_30d": -3.8050003051757764,
-   "high_24h": null,
-   "low_24h": null,
-   "ath_pct": null,
-   "volume": null,
-   "history": [
-    [
-     "2026-04-14",
-     364.20001220703125
-    ],
-    [
-     "2026-04-15",
-     391.95001220703125
-    ],
-    [
-     "2026-04-16",
-     388.8999938964844
-    ],
-    [
-     "2026-04-17",
-     400.6199951171875
-    ],
-    [
-     "2026-04-20",
-     392.5
-    ],
-    [
-     "2026-04-21",
-     386.4200134277344
-    ],
-    [
-     "2026-04-22",
-     387.510009765625
-    ],
-    [
-     "2026-04-23",
-     373.7200012207031
-    ],
-    [
-     "2026-04-24",
-     376.29998779296875
-    ],
-    [
-     "2026-04-27",
-     378.6700134277344
-    ],
-    [
-     "2026-04-28",
-     376.0199890136719
-    ],
-    [
-     "2026-04-29",
-     372.79998779296875
-    ],
-    [
-     "2026-04-30",
-     381.6300048828125
-    ],
-    [
-     "2026-05-01",
-     390.82000732421875
-    ],
-    [
-     "2026-05-04",
-     392.510009765625
-    ],
-    [
-     "2026-05-05",
-     389.3699951171875
-    ],
-    [
-     "2026-05-06",
-     398.7300109863281
-    ],
-    [
-     "2026-05-07",
-     411.7900085449219
-    ],
-    [
-     "2026-05-08",
-     428.3500061035156
-    ],
-    [
-     "2026-05-11",
-     445.0
-    ],
-    [
-     "2026-05-12",
-     433.45001220703125
-    ],
-    [
-     "2026-05-13",
-     445.2699890136719
-    ],
-    [
-     "2026-05-14",
-     443.29998779296875
-    ],
-    [
-     "2026-05-15",
-     422.239990234375
-    ],
-    [
-     "2026-05-18",
-     409.989990234375
-    ],
-    [
-     "2026-05-19",
-     404.1099853515625
-    ],
-    [
-     "2026-05-20",
-     417.260009765625
-    ],
-    [
-     "2026-05-21",
-     417.8500061035156
-    ],
-    [
-     "2026-05-22",
-     426.010009765625
-    ],
-    [
-     "2026-05-26",
-     433.5899963378906
-    ],
-    [
-     "2026-05-27",
-     440.3599853515625
-    ],
-    [
-     "2026-05-28",
-     442.1000061035156
-    ],
-    [
-     "2026-05-29",
-     435.7900085449219
-    ],
-    [
-     "2026-06-01",
-     415.8800048828125
-    ],
-    [
-     "2026-06-02",
-     423.739990234375
-    ],
-    [
-     "2026-06-03",
-     423.70001220703125
-    ],
-    [
-     "2026-06-04",
-     418.45001220703125
-    ],
-    [
-     "2026-06-05",
-     391.0
-    ],
-    [
-     "2026-06-08",
-     408.95001220703125
-    ],
-    [
-     "2026-06-09",
-     396.67999267578125
-    ],
-    [
-     "2026-06-10",
-     381.5899963378906
-    ],
-    [
-     "2026-06-11",
-     399.1499938964844
-    ],
-    [
-     "2026-06-12",
-     406.42999267578125
-    ],
-    [
-     "2026-06-15",
-     411.1499938964844
-    ],
-    [
-     "2026-06-16",
-     404.6600036621094
-    ],
-    [
-     "2026-06-17",
-     396.3800048828125
-    ],
-    [
-     "2026-06-18",
-     400.489990234375
-    ],
-    [
-     "2026-06-22",
-     405.04998779296875
-    ],
-    [
-     "2026-06-23",
-     381.6099853515625
-    ],
-    [
-     "2026-06-24",
-     375.5299987792969
-    ],
-    [
-     "2026-06-25",
-     375.1199951171875
-    ],
-    [
-     "2026-06-26",
-     379.7099914550781
-    ],
-    [
-     "2026-06-29",
-     411.8399963378906
-    ],
-    [
-     "2026-06-30",
-     420.6000061035156
-    ],
-    [
-     "2026-07-01",
-     425.29998779296875
-    ],
-    [
-     "2026-07-02",
-     393.45001220703125
-    ],
-    [
-     "2026-07-06",
-     419.7699890136719
-    ],
-    [
-     "2026-07-07",
-     402.8999938964844
-    ],
-    [
-     "2026-07-08",
-     394.05999755859375
-    ],
-    [
-     "2026-07-09",
-     406.54998779296875
-    ],
-    [
-     "2026-07-10",
-     407.760009765625
-    ],
-    [
-     "2026-07-13",
-     394.760009765625
-    ],
-    [
-     "2026-07-14",
-     396.17999267578125
-    ],
-    [
-     "2026-07-15",
-     394.4599914550781
-    ],
-    [
-     "2026-07-16",
-     391.05999755859375
-    ],
-    [
-     "2026-07-17",
-     380.8399963378906
-    ],
-    [
-     "2026-07-20",
-     369.57000732421875
-    ],
-    [
-     "2026-07-21",
-     378.92999267578125
-    ],
-    [
-     "2026-07-22",
-     374.010009765625
-    ],
-    [
-     "2026-07-23",
-     319.69000244140625
-    ],
-    [
-     "2026-07-24",
-     313.0299987792969
-    ],
-    [
-     "2026-07-27",
-     309.2200012207031
-    ],
-    [
-     "2026-07-28",
-     307.44000244140625
-    ],
-    [
-     "2026-07-29",
-     298.32000732421875
-    ],
-    [
-     "2026-07-30",
-     308.8500061035156
-    ],
-    [
-     "2026-07-31",
-     311.2099914550781
-    ],
-    [
-     "2026-08-03",
-     322.0799865722656
-    ],
-    [
-     "2026-08-04",
-     327.3500061035156
-    ],
-    [
-     "2026-08-05",
-     321.54998779296875
-    ],
-    [
-     "2026-08-06",
-     319.5299987792969
-    ],
-    [
-     "2026-08-07",
-     328.5799865722656
-    ],
-    [
-     "2026-08-10",
-     330.8800048828125
-    ],
-    [
-     "2026-08-11",
-     332.80999755859375
-    ],
-    [
-     "2026-08-12",
-     327.510009765625
-    ],
-    [
-     "2026-08-13",
-     339.9599914550781
-    ],
-    [
-     "2026-08-14",
-     342.2699890136719
-    ],
-    [
-     "2026-08-17",
-     339.29998779296875
-    ],
-    [
-     "2026-08-18",
-     336.8699951171875
-    ],
-    [
-     "2026-08-19",
-     351.1199951171875
-    ],
-    [
-     "2026-08-20",
-     345.1300048828125
-    ],
-    [
-     "2026-08-21",
-     362.8599853515625
-    ],
-    [
-     "2026-08-24",
-     348.95001220703125
-    ],
-    [
-     "2026-08-25",
-     350.25
-    ],
-    [
-     "2026-08-26",
-     345.82000732421875
-    ],
-    [
-     "2026-08-27",
-     354.80999755859375
-    ],
-    [
-     "2026-08-28",
-     348.75
-    ],
-    [
-     "2026-08-31",
-     367.95001220703125
-    ],
-    [
-     "2026-09-01",
-     356.0899963378906
-    ],
-    [
-     "2026-09-02",
-     357.010009765625
-    ],
-    [
-     "2026-09-03",
-     376.3699951171875
-    ],
-    [
-     "2026-09-04",
-     354.0799865722656
-    ],
-    [
-     "2026-09-08",
-     368.1600036621094
-    ],
-    [
-     "2026-09-09",
-     367.80999755859375
-    ],
-    [
-     "2026-09-10",
-     363.55999755859375
-    ],
-    [
-     "2026-09-11",
-     365.44000244140625
-    ],
-    [
-     "2026-09-14",
-     358.9700012207031
-    ],
-    [
-     "2026-09-15",
-     356.5799865722656
-    ],
-    [
-     "2026-09-16",
-     358.0799865722656
-    ],
-    [
-     "2026-09-17",
-     366.20001220703125
-    ],
-    [
-     "2026-09-18",
-     364.2699890136719
-    ],
-    [
-     "2026-09-21",
-     375.29998779296875
-    ],
-    [
-     "2026-09-22",
-     378.8999938964844
-    ],
-    [
-     "2026-09-23",
-     380.1199951171875
-    ],
-    [
-     "2026-09-24",
-     377.94000244140625
-    ],
-    [
-     "2026-09-25",
-     372.1099853515625
-    ],
-    [
-     "2026-09-28",
-     357.45001220703125
-    ],
-    [
-     "2026-09-29",
-     352.8399963378906
-    ],
-    [
-     "2026-09-30",
-     354.80999755859375
-    ],
-    [
-     "2026-10-01",
-     354.1099853515625
-    ],
-    [
-     "2026-10-02",
-     370.5899963378906
-    ],
-    [
-     "2026-10-05",
-     378.7300109863281
-    ],
-    [
-     "2026-10-06",
-     380.67999267578125
-    ],
-    [
-     "2026-10-07",
-     377.80999755859375
-    ],
-    [
-     "2026-10-08",
-     375.0
-    ],
-    [
-     "2026-10-09",
-     382.70001220703125
-    ],
-    [
-     "2026-10-12",
-     378.0299987792969
-    ],
-    [
-     "2026-10-13",
-     375.2300109863281
-    ],
-    [
-     "2026-10-14",
-     367.1600036621094
-    ],
-    [
-     "2026-10-15",
-     362.44000244140625
-    ],
-    [
-     "2026-10-16",
-     354.7200012207031
-    ],
-    [
-     "2026-10-19",
-     368.05999755859375
-    ],
-    [
-     "2026-10-20",
-     373.7099914550781
-    ],
-    [
-     "2026-10-21",
-     386.4700012207031
-    ],
-    [
-     "2026-10-22",
-     374.5799865722656
-    ],
-    [
-     "2026-10-23",
-     372.2200012207031
-    ],
-    [
-     "2026-10-26",
-     391.6199951171875
-    ],
-    [
-     "2026-10-27",
-     407.4599914550781
-    ],
-    [
-     "2026-10-28",
-     404.2200012207031
-    ],
-    [
-     "2026-10-29",
-     403.29998779296875
-    ],
-    [
-     "2026-10-30",
-     399.80999755859375
-    ],
-    [
-     "2026-11-02",
-     403.82000732421875
-    ],
-    [
-     "2026-11-03",
-     398.5
-    ],
-    [
-     "2026-11-04",
-     385.19000244140625
-    ],
-    [
-     "2026-11-05",
-     343.69000244140625
-    ],
-    [
-     "2026-11-06",
-     358.2200012207031
-    ],
-    [
-     "2026-11-09",
-     378.04998779296875
-    ],
-    [
-     "2026-11-10",
-     379.7799987792969
-    ],
-    [
-     "2026-11-11",
-     390.8399963378906
-    ],
-    [
-     "2026-11-12",
-     397.45001220703125
-    ],
-    [
-     "2026-11-13",
-     390.2200012207031
-    ],
-    [
-     "2026-11-16",
-     379.739990234375
-    ],
-    [
-     "2026-11-17",
-     380.1099853515625
-    ],
-    [
-     "2026-11-18",
-     383.7200012207031
-    ],
-    [
-     "2026-11-19",
-     374.4100036621094
-    ],
-    [
-     "2026-11-20",
-     345.82000732421875
-    ],
-    [
-     "2026-11-23",
-     385.4599914550781
-    ],
-    [
-     "2026-11-24",
-     384.67999267578125
-    ],
-    [
-     "2026-11-25",
-     380.1400146484375
-    ],
-    [
-     "2026-11-27",
-     400.0
-    ],
-    [
-     "2026-11-30",
-     413.7300109863281
-    ],
-    [
-     "2026-12-01",
-     424.4599914550781
-    ],
-    [
-     "2026-12-02",
-     424.5899963378906
-    ],
-    [
-     "2026-12-03",
-     424.760009765625
-    ],
-    [
-     "2026-12-04",
-     410.6499938964844
-    ],
-    [
-     "2026-12-07",
-     368.1199951171875
-    ],
-    [
-     "2026-12-08",
-     364.70001220703125
-    ],
-    [
-     "2026-12-09",
-     349.0199890136719
-    ],
-    [
-     "2026-12-10",
-     347.8699951171875
-    ],
-    [
-     "2026-12-11",
-     349.1700134277344
-    ],
-    [
-     "2026-12-14",
-     362.57000732421875
-    ],
-    [
-     "2026-12-15",
-     366.17999267578125
-    ],
-    [
-     "2026-12-16",
-     363.55999755859375
-    ],
-    [
-     "2026-12-17",
-     376.0299987792969
-    ],
-    [
-     "2026-12-18",
-     393.3299865722656
-    ],
-    [
-     "2026-12-21",
-     391.5400085449219
-    ],
-    [
-     "2026-12-22",
-     392.1600036621094
-    ],
-    [
-     "2026-12-23",
-     394.0199890136719
-    ],
-    [
-     "2026-12-24",
-     393.5199890136719
-    ],
-    [
-     "2026-12-28",
-     385.8299865722656
-    ],
-    [
-     "2026-12-29",
-     384.7799987792969
-    ]
-   ],
-   "source": "yahoo:TSLA"
-  },
-  "PLTR": {
-   "name": "Palantir",
-   "class": "equity",
-   "tier": "spec",
-   "wallet": null,
-   "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 207.82000732421875,
-   "rub": null,
-   "chg_24h": 0.4835122157366367,
-   "chg_7d": 0.3767455870267167,
-   "chg_30d": 20.706284215842953,
-   "high_24h": null,
-   "low_24h": null,
-   "ath_pct": null,
-   "volume": null,
-   "history": [
-    [
-     "2026-04-14",
-     135.6999969482422
-    ],
-    [
-     "2026-04-15",
-     142.14999389648438
-    ],
-    [
-     "2026-04-16",
-     142.75999450683594
-    ],
-    [
-     "2026-04-17",
-     146.38999938964844
-    ],
-    [
-     "2026-04-20",
-     145.88999938964844
-    ],
-    [
-     "2026-04-21",
-     145.97000122070312
-    ],
-    [
-     "2026-04-22",
-     152.6199951171875
-    ],
-    [
-     "2026-04-23",
-     141.57000732421875
-    ],
-    [
-     "2026-04-24",
-     143.08999633789062
-    ],
-    [
-     "2026-04-27",
-     143.10000610351562
-    ],
-    [
-     "2026-04-28",
-     141.17999267578125
-    ],
-    [
-     "2026-04-29",
-     137.97000122070312
-    ],
-    [
-     "2026-04-30",
-     139.11000061035156
-    ],
-    [
-     "2026-05-01",
-     144.07000732421875
-    ],
-    [
-     "2026-05-04",
-     146.02999877929688
-    ],
-    [
-     "2026-05-05",
-     135.91000366210938
-    ],
-    [
-     "2026-05-06",
-     133.7899932861328
-    ],
-    [
-     "2026-05-07",
-     137.0500030517578
-    ],
-    [
-     "2026-05-08",
-     137.8000030517578
-    ],
-    [
-     "2026-05-11",
-     136.88999938964844
-    ],
-    [
-     "2026-05-12",
-     136.0
-    ],
-    [
-     "2026-05-13",
-     130.0500030517578
-    ],
-    [
-     "2026-05-14",
-     133.72999572753906
-    ],
-    [
-     "2026-05-15",
-     133.99000549316406
-    ],
-    [
-     "2026-05-18",
-     135.13999938964844
-    ],
-    [
-     "2026-05-19",
-     135.25999450683594
-    ],
-    [
-     "2026-05-20",
-     137.14999389648438
-    ],
-    [
-     "2026-05-21",
-     137.4149932861328
-    ],
-    [
-     "2026-05-22",
-     136.8800048828125
-    ],
-    [
-     "2026-05-26",
-     136.60000610351562
-    ],
-    [
-     "2026-05-27",
-     132.50999450683594
-    ],
-    [
-     "2026-05-28",
-     143.33999633789062
-    ],
-    [
-     "2026-05-29",
-     156.5399932861328
-    ],
-    [
-     "2026-06-01",
-     160.64999389648438
-    ],
-    [
-     "2026-06-02",
-     152.1699981689453
-    ],
-    [
-     "2026-06-03",
-     142.1999969482422
-    ],
-    [
-     "2026-06-04",
-     141.6999969482422
-    ],
-    [
-     "2026-06-05",
-     135.52999877929688
-    ],
-    [
-     "2026-06-08",
-     136.47000122070312
-    ],
-    [
-     "2026-06-09",
-     132.07000732421875
-    ],
-    [
-     "2026-06-10",
-     130.2100067138672
-    ],
-    [
-     "2026-06-11",
-     131.0800018310547
-    ],
-    [
-     "2026-06-12",
-     127.98999786376953
-    ],
-    [
-     "2026-06-15",
-     134.7100067138672
-    ],
-    [
-     "2026-06-16",
-     133.25
-    ],
-    [
-     "2026-06-17",
-     130.6300048828125
-    ],
-    [
-     "2026-06-18",
-     128.47000122070312
-    ],
-    [
-     "2026-06-22",
-     119.5
-    ],
-    [
-     "2026-06-23",
-     116.69999694824219
-    ],
-    [
-     "2026-06-24",
-     113.5
-    ],
-    [
-     "2026-06-25",
-     107.2699966430664
-    ],
-    [
-     "2026-06-26",
-     112.93000030517578
-    ],
-    [
-     "2026-06-29",
-     115.69999694824219
-    ],
-    [
-     "2026-06-30",
-     116.66999816894531
-    ],
-    [
-     "2026-07-01",
-     125.7300033569336
-    ],
-    [
-     "2026-07-02",
-     129.3000030517578
-    ],
-    [
-     "2026-07-06",
-     132.5399932861328
-    ],
-    [
-     "2026-07-07",
-     134.3699951171875
-    ],
-    [
-     "2026-07-08",
-     132.22000122070312
-    ],
-    [
-     "2026-07-09",
-     129.0399932861328
-    ],
-    [
-     "2026-07-10",
-     126.79000091552734
-    ],
-    [
-     "2026-07-13",
-     130.0399932861328
-    ],
-    [
-     "2026-07-14",
-     133.72000122070312
-    ],
-    [
-     "2026-07-15",
-     133.75999450683594
-    ],
-    [
-     "2026-07-16",
-     134.44000244140625
-    ],
-    [
-     "2026-07-17",
-     132.3800048828125
-    ],
-    [
-     "2026-07-20",
-     134.85000610351562
-    ],
-    [
-     "2026-07-21",
-     132.66000366210938
-    ],
-    [
-     "2026-07-22",
-     124.56999969482422
-    ],
-    [
-     "2026-07-23",
-     123.37000274658203
-    ],
-    [
-     "2026-07-24",
-     122.91999816894531
-    ],
-    [
-     "2026-07-27",
-     131.52999877929688
-    ],
-    [
-     "2026-07-28",
-     123.52999877929688
-    ],
-    [
-     "2026-07-29",
-     123.0
-    ],
-    [
-     "2026-07-30",
-     122.26000213623047
-    ],
-    [
-     "2026-07-31",
-     123.05999755859375
-    ],
-    [
-     "2026-08-03",
-     125.6500015258789
-    ],
-    [
-     "2026-08-04",
-     162.66000366210938
-    ],
-    [
-     "2026-08-05",
-     158.42999267578125
-    ],
-    [
-     "2026-08-06",
-     155.9199981689453
-    ],
-    [
-     "2026-08-07",
-     172.00999450683594
-    ],
-    [
-     "2026-08-10",
-     175.22999572753906
-    ],
-    [
-     "2026-08-11",
-     174.94000244140625
-    ],
-    [
-     "2026-08-12",
-     171.0399932861328
-    ],
-    [
-     "2026-08-13",
-     179.00999450683594
-    ],
-    [
-     "2026-08-14",
-     174.0399932861328
-    ],
-    [
-     "2026-08-17",
-     172.5500030517578
-    ],
-    [
-     "2026-08-18",
-     171.5399932861328
-    ],
-    [
-     "2026-08-19",
-     175.19000244140625
-    ],
-    [
-     "2026-08-20",
-     173.9600067138672
-    ],
-    [
-     "2026-08-21",
-     179.94000244140625
-    ],
-    [
-     "2026-08-24",
-     175.88999938964844
-    ],
-    [
-     "2026-08-25",
-     172.72999572753906
-    ],
-    [
-     "2026-08-26",
-     177.5
-    ],
-    [
-     "2026-08-27",
-     185.92999267578125
-    ],
-    [
-     "2026-08-28",
-     186.2899932861328
-    ],
-    [
-     "2026-08-31",
-     186.3800048828125
-    ],
-    [
-     "2026-09-01",
-     179.9199981689453
-    ],
-    [
-     "2026-09-02",
-     169.4600067138672
-    ],
-    [
-     "2026-09-03",
-     182.52999877929688
-    ],
-    [
-     "2026-09-04",
-     174.3300018310547
-    ],
-    [
-     "2026-09-08",
-     170.3000030517578
-    ],
-    [
-     "2026-09-09",
-     169.52999877929688
-    ],
-    [
-     "2026-09-10",
-     165.86000061035156
-    ],
-    [
-     "2026-09-11",
-     167.22999572753906
-    ],
-    [
-     "2026-09-14",
-     173.30999755859375
-    ],
-    [
-     "2026-09-15",
-     172.55999755859375
-    ],
-    [
-     "2026-09-16",
-     174.33999633789062
-    ],
-    [
-     "2026-09-17",
-     176.24000549316406
-    ],
-    [
-     "2026-09-18",
-     177.63999938964844
-    ],
-    [
-     "2026-09-21",
-     183.08999633789062
-    ],
-    [
-     "2026-09-22",
-     184.99000549316406
-    ],
-    [
-     "2026-09-23",
-     191.7899932861328
-    ],
-    [
-     "2026-09-24",
-     192.58999633789062
-    ],
-    [
-     "2026-09-25",
-     189.6699981689453
-    ],
-    [
-     "2026-09-28",
-     187.47999572753906
-    ],
-    [
-     "2026-09-29",
-     186.97000122070312
-    ],
-    [
-     "2026-09-30",
-     187.0500030517578
-    ],
-    [
-     "2026-10-01",
-     190.0399932861328
-    ],
-    [
-     "2026-10-02",
-     188.75
-    ],
-    [
-     "2026-10-05",
-     189.39999389648438
-    ],
-    [
-     "2026-10-06",
-     192.07000732421875
-    ],
-    [
-     "2026-10-07",
-     194.1199951171875
-    ],
-    [
-     "2026-10-08",
-     198.77999877929688
-    ],
-    [
-     "2026-10-09",
-     209.0500030517578
-    ],
-    [
-     "2026-10-12",
-     209.0
-    ],
-    [
-     "2026-10-13",
-     208.6699981689453
-    ],
-    [
-     "2026-10-14",
-     200.97000122070312
-    ],
-    [
-     "2026-10-15",
-     200.5
-    ],
-    [
-     "2026-10-16",
-     186.02999877929688
-    ],
-    [
-     "2026-10-19",
-     194.14999389648438
-    ],
-    [
-     "2026-10-20",
-     192.60000610351562
-    ],
-    [
-     "2026-10-21",
-     201.72000122070312
-    ],
-    [
-     "2026-10-22",
-     196.19000244140625
-    ],
-    [
-     "2026-10-23",
-     196.75
-    ],
-    [
-     "2026-10-26",
-     198.83999633789062
-    ],
-    [
-     "2026-10-27",
-     198.72999572753906
-    ],
-    [
-     "2026-10-28",
-     196.80999755859375
-    ],
-    [
-     "2026-10-29",
-     196.4199981689453
-    ],
-    [
-     "2026-10-30",
-     184.11000061035156
-    ],
-    [
-     "2026-11-02",
-     178.33999633789062
-    ],
-    [
-     "2026-11-03",
-     175.39999389648438
-    ],
-    [
-     "2026-11-04",
-     171.6999969482422
-    ],
-    [
-     "2026-11-05",
-     154.99000549316406
-    ],
-    [
-     "2026-11-06",
-     160.3800048828125
-    ],
-    [
-     "2026-11-09",
-     169.1999969482422
-    ],
-    [
-     "2026-11-10",
-     168.82000732421875
-    ],
-    [
-     "2026-11-11",
-     172.39999389648438
-    ],
-    [
-     "2026-11-12",
-     171.5800018310547
-    ],
-    [
-     "2026-11-13",
-     167.99000549316406
-    ],
-    [
-     "2026-11-16",
-     160.38999938964844
-    ],
-    [
-     "2026-11-17",
-     156.55999755859375
-    ],
-    [
-     "2026-11-18",
-     156.6699981689453
-    ],
-    [
-     "2026-11-19",
-     153.67999267578125
-    ],
-    [
-     "2026-11-20",
-     143.49000549316406
-    ],
-    [
-     "2026-11-23",
-     159.36000061035156
-    ],
-    [
-     "2026-11-24",
-     161.17999267578125
-    ],
-    [
-     "2026-11-25",
-     163.58999633789062
-    ],
-    [
-     "2026-11-27",
-     172.1699981689453
-    ],
-    [
-     "2026-11-30",
-     168.38999938964844
-    ],
-    [
-     "2026-12-01",
-     180.5500030517578
-    ],
-    [
-     "2026-12-02",
-     183.83999633789062
-    ],
-    [
-     "2026-12-03",
-     181.77000427246094
-    ],
-    [
-     "2026-12-04",
-     177.9199981689453
-    ],
-    [
-     "2026-12-07",
-     177.55999755859375
-    ],
-    [
-     "2026-12-08",
-     184.4199981689453
-    ],
-    [
-     "2026-12-09",
-     188.41000366210938
-    ],
-    [
-     "2026-12-10",
-     180.8699951171875
-    ],
-    [
-     "2026-12-11",
-     179.8300018310547
-    ],
-    [
-     "2026-12-14",
-     175.88999938964844
-    ],
-    [
-     "2026-12-15",
-     177.9600067138672
-    ],
-    [
-     "2026-12-16",
-     182.9600067138672
-    ],
-    [
-     "2026-12-17",
-     194.8000030517578
-    ],
-    [
-     "2026-12-18",
-     204.25999450683594
-    ],
-    [
-     "2026-12-21",
-     207.0399932861328
-    ],
-    [
-     "2026-12-22",
-     205.75
-    ],
-    [
-     "2026-12-23",
-     207.8300018310547
-    ],
-    [
-     "2026-12-24",
-     208.16000366210938
-    ],
-    [
-     "2026-12-28",
-     206.82000732421875
-    ],
-    [
-     "2026-12-29",
-     207.82000732421875
-    ]
-   ],
-   "source": "yahoo:PLTR"
-  },
-  "DXY": {
-   "name": "Индекс доллара",
-   "class": "index",
-   "tier": "macro",
-   "wallet": null,
-   "wallet_earn": null,
-   "date": "2026-12-29",
-   "usd": 106.76100158691406,
-   "rub": null,
-   "chg_24h": 0.3392857667839033,
-   "chg_7d": 0.566124627046527,
-   "chg_30d": 2.6449374042703866,
-   "high_24h": null,
-   "low_24h": null,
-   "ath_pct": null,
-   "volume": null,
-   "history": [
-    [
-     "2026-04-14",
-     98.12000274658203
-    ],
-    [
-     "2026-04-15",
-     98.05999755859375
-    ],
-    [
-     "2026-04-16",
-     98.22000122070312
-    ],
-    [
-     "2026-04-17",
-     98.0999984741211
-    ],
-    [
-     "2026-04-20",
-     98.05000305175781
-    ],
-    [
-     "2026-04-21",
-     98.41000366210938
-    ],
-    [
-     "2026-04-22",
-     98.58999633789062
-    ],
-    [
-     "2026-04-23",
-     98.80000305175781
-    ],
-    [
-     "2026-04-24",
-     98.51000213623047
-    ],
-    [
-     "2026-04-27",
-     98.4800033569336
-    ],
-    [
-     "2026-04-28",
-     98.62000274658203
-    ],
-    [
-     "2026-04-29",
-     98.91999816894531
-    ],
-    [
-     "2026-04-30",
-     98.08000183105469
-    ],
-    [
-     "2026-05-01",
-     98.20999908447266
-    ],
-    [
-     "2026-05-04",
-     98.47000122070312
-    ],
-    [
-     "2026-05-05",
-     98.4800033569336
-    ],
-    [
-     "2026-05-06",
-     98.0199966430664
-    ],
-    [
-     "2026-05-07",
-     98.25
-    ],
-    [
-     "2026-05-08",
-     97.83999633789062
-    ],
-    [
-     "2026-05-11",
-     97.94000244140625
-    ],
-    [
-     "2026-05-12",
-     98.29000091552734
-    ],
-    [
-     "2026-05-13",
-     98.4800033569336
-    ],
-    [
-     "2026-05-14",
-     98.87999725341797
-    ],
-    [
-     "2026-05-15",
-     99.2699966430664
-    ],
-    [
-     "2026-05-18",
-     98.97000122070312
-    ],
-    [
-     "2026-05-19",
-     99.30000305175781
-    ],
-    [
-     "2026-05-20",
-     99.11000061035156
-    ],
-    [
-     "2026-05-21",
-     99.19000244140625
-    ],
-    [
-     "2026-05-22",
-     99.31999969482422
-    ],
-    [
-     "2026-05-26",
-     99.16999816894531
-    ],
-    [
-     "2026-05-27",
-     99.20999908447266
-    ],
-    [
-     "2026-05-28",
-     99.0199966430664
-    ],
-    [
-     "2026-05-29",
-     98.91000366210938
-    ],
-    [
-     "2026-06-01",
-     99.19999694824219
-    ],
-    [
-     "2026-06-02",
-     99.22000122070312
-    ],
-    [
-     "2026-06-03",
-     99.52999877929688
-    ],
-    [
-     "2026-06-04",
-     99.41000366210938
-    ],
-    [
-     "2026-06-05",
-     100.06999969482422
-    ],
-    [
-     "2026-06-08",
-     100.05000305175781
-    ],
-    [
-     "2026-06-09",
-     99.91000366210938
-    ],
-    [
-     "2026-06-10",
-     99.94999694824219
-    ],
-    [
-     "2026-06-11",
-     99.86000061035156
-    ],
-    [
-     "2026-06-12",
-     99.75
-    ],
-    [
-     "2026-06-15",
-     99.62999725341797
-    ],
-    [
-     "2026-06-16",
-     99.54000091552734
-    ],
-    [
-     "2026-06-17",
-     100.08999633789062
-    ],
-    [
-     "2026-06-18",
-     100.8499984741211
-    ],
-    [
-     "2026-06-22",
-     101.0199966430664
-    ],
-    [
-     "2026-06-23",
-     101.41000366210938
-    ],
-    [
-     "2026-06-24",
-     101.61000061035156
-    ],
-    [
-     "2026-06-25",
-     101.43000030517578
-    ],
-    [
-     "2026-06-26",
-     101.36000061035156
-    ],
-    [
-     "2026-06-29",
-     101.11000061035156
-    ],
-    [
-     "2026-06-30",
-     101.19000244140625
-    ],
-    [
-     "2026-07-01",
-     101.38999938964844
-    ],
-    [
-     "2026-07-02",
-     100.86000061035156
-    ],
-    [
-     "2026-07-06",
-     100.8499984741211
-    ],
-    [
-     "2026-07-07",
-     101.13999938964844
-    ],
-    [
-     "2026-07-08",
-     101.05000305175781
-    ],
-    [
-     "2026-07-09",
-     100.94000244140625
-    ],
-    [
-     "2026-07-10",
-     100.97000122070312
-    ],
-    [
-     "2026-07-13",
-     101.27999877929688
-    ],
-    [
-     "2026-07-14",
-     100.94000244140625
-    ],
-    [
-     "2026-07-15",
-     100.5
-    ],
-    [
-     "2026-07-16",
-     100.7300033569336
-    ],
-    [
-     "2026-07-17",
-     100.75
-    ],
-    [
-     "2026-07-20",
-     100.98999786376953
-    ],
-    [
-     "2026-07-21",
-     101.18000030517578
-    ],
-    [
-     "2026-07-22",
-     101.13999938964844
-    ],
-    [
-     "2026-07-23",
-     101.43000030517578
-    ],
-    [
-     "2026-07-24",
-     101.47000122070312
-    ],
-    [
-     "2026-07-27",
-     101.51000213623047
-    ],
-    [
-     "2026-07-28",
-     101.37999725341797
-    ],
-    [
-     "2026-07-29",
-     100.80000305175781
-    ],
-    [
-     "2026-07-30",
-     100.01000213623047
-    ],
-    [
-     "2026-07-31",
-     99.80000305175781
-    ],
-    [
-     "2026-08-03",
-     99.95999908447266
-    ],
-    [
-     "2026-08-04",
-     99.88999938964844
-    ],
-    [
-     "2026-08-05",
-     99.69000244140625
-    ],
-    [
-     "2026-08-06",
-     99.97000122070312
-    ],
-    [
-     "2026-08-07",
-     99.5999984741211
-    ],
-    [
-     "2026-08-10",
-     99.80999755859375
-    ],
-    [
-     "2026-08-11",
-     99.81999969482422
-    ],
-    [
-     "2026-08-12",
-     100.01000213623047
-    ],
-    [
-     "2026-08-13",
-     99.95999908447266
-    ],
-    [
-     "2026-08-14",
-     99.66999816894531
-    ],
-    [
-     "2026-08-17",
-     99.63999938964844
-    ],
-    [
-     "2026-08-18",
-     99.6500015258789
-    ],
-    [
-     "2026-08-19",
-     98.83000183105469
-    ],
-    [
-     "2026-08-20",
-     98.9000015258789
-    ],
-    [
-     "2026-08-21",
-     98.80000305175781
-    ],
-    [
-     "2026-08-24",
-     99.0
-    ],
-    [
-     "2026-08-25",
-     98.91999816894531
-    ],
-    [
-     "2026-08-26",
-     99.16999816894531
-    ],
-    [
-     "2026-08-27",
-     99.16000366210938
-    ],
-    [
-     "2026-08-28",
-     99.69999694824219
-    ],
-    [
-     "2026-08-31",
-     99.43000030517578
-    ],
-    [
-     "2026-09-01",
-     99.66999816894531
-    ],
-    [
-     "2026-09-02",
-     99.55999755859375
-    ],
-    [
-     "2026-09-03",
-     99.0
-    ],
-    [
-     "2026-09-04",
-     99.16000366210938
-    ],
-    [
-     "2026-09-08",
-     98.83999633789062
-    ],
-    [
-     "2026-09-09",
-     98.7699966430664
-    ],
-    [
-     "2026-09-10",
-     99.08999633789062
-    ],
-    [
-     "2026-09-11",
-     99.12000274658203
-    ],
-    [
-     "2026-09-14",
-     99.45999908447266
-    ],
-    [
-     "2026-09-15",
-     99.6500015258789
-    ],
-    [
-     "2026-09-16",
-     100.30999755859375
-    ],
-    [
-     "2026-09-17",
-     100.22000122070312
-    ],
-    [
-     "2026-09-18",
-     100.22000122070312
-    ],
-    [
-     "2026-09-21",
-     100.43000030517578
-    ],
-    [
-     "2026-09-22",
-     100.5999984741211
-    ],
-    [
-     "2026-09-23",
-     101.0999984741211
-    ],
-    [
-     "2026-09-24",
-     101.29000091552734
-    ],
-    [
-     "2026-09-25",
-     100.97000122070312
-    ],
-    [
-     "2026-09-28",
-     101.19999694824219
-    ],
-    [
-     "2026-09-29",
-     101.37000274658203
-    ],
-    [
-     "2026-09-30",
-     101.44999694824219
-    ],
-    [
-     "2026-10-01",
-     102.0999984741211
-    ],
-    [
-     "2026-10-02",
-     101.93000030517578
-    ],
-    [
-     "2026-10-05",
-     102.16999816894531
-    ],
-    [
-     "2026-10-06",
-     101.83000183105469
-    ],
-    [
-     "2026-10-07",
-     102.23999786376953
-    ],
-    [
-     "2026-10-08",
-     102.13999938964844
-    ],
-    [
-     "2026-10-09",
-     102.20999908447266
-    ],
-    [
-     "2026-10-12",
-     102.58000183105469
-    ],
-    [
-     "2026-10-13",
-     102.18000030517578
-    ],
-    [
-     "2026-10-14",
-     102.55000305175781
-    ],
-    [
-     "2026-10-15",
-     102.0
-    ],
-    [
-     "2026-10-16",
-     101.83999633789062
-    ],
-    [
-     "2026-10-19",
-     101.9800033569336
-    ],
-    [
-     "2026-10-20",
-     101.7300033569336
-    ],
-    [
-     "2026-10-21",
-     101.77999877929688
-    ],
-    [
-     "2026-10-22",
-     101.61000061035156
-    ],
-    [
-     "2026-10-23",
-     101.80999755859375
-    ],
-    [
-     "2026-10-26",
-     101.95999908447266
-    ],
-    [
-     "2026-10-27",
-     102.31999969482422
-    ],
-    [
-     "2026-10-28",
-     102.19000244140625
-    ],
-    [
-     "2026-10-29",
-     102.04000091552734
-    ],
-    [
-     "2026-10-30",
-     101.87999725341797
-    ],
-    [
-     "2026-11-02",
-     101.75
-    ],
-    [
-     "2026-11-03",
-     101.87000274658203
-    ],
-    [
-     "2026-11-04",
-     101.51000213623047
-    ],
-    [
-     "2026-11-05",
-     101.55000305175781
-    ],
-    [
-     "2026-11-06",
-     102.30000305175781
-    ],
-    [
-     "2026-11-09",
-     101.6500015258789
-    ],
-    [
-     "2026-11-10",
-     102.2300033569336
-    ],
-    [
-     "2026-11-11",
-     102.91000366210938
-    ],
-    [
-     "2026-11-12",
-     103.16999816894531
-    ],
-    [
-     "2026-11-13",
-     103.41000366210938
-    ],
-    [
-     "2026-11-16",
-     103.55000305175781
-    ],
-    [
-     "2026-11-17",
-     103.48999786376953
-    ],
-    [
-     "2026-11-18",
-     103.86000061035156
-    ],
-    [
-     "2026-11-19",
-     103.9000015258789
-    ],
-    [
-     "2026-11-20",
-     103.80999755859375
-    ],
-    [
-     "2026-11-23",
-     104.31999969482422
-    ],
-    [
-     "2026-11-24",
-     103.80999755859375
-    ],
-    [
-     "2026-11-25",
-     103.66999816894531
-    ],
-    [
-     "2026-11-27",
-     104.01000213623047
-    ],
-    [
-     "2026-11-30",
-     104.38999938964844
-    ],
-    [
-     "2026-12-01",
-     104.72000122070312
-    ],
-    [
-     "2026-12-02",
-     104.83999633789062
-    ],
-    [
-     "2026-12-03",
-     105.04000091552734
-    ],
-    [
-     "2026-12-04",
-     104.9000015258789
-    ],
-    [
-     "2026-12-07",
-     104.63999938964844
-    ],
-    [
-     "2026-12-08",
-     104.73999786376953
-    ],
-    [
-     "2026-12-09",
-     104.6500015258789
-    ],
-    [
-     "2026-12-10",
-     105.66999816894531
-    ],
-    [
-     "2026-12-11",
-     105.51000213623047
-    ],
-    [
-     "2026-12-14",
-     105.91999816894531
-    ],
-    [
-     "2026-12-15",
-     105.72000122070312
-    ],
-    [
-     "2026-12-16",
-     106.62000274658203
-    ],
-    [
-     "2026-12-17",
-     106.05000305175781
-    ],
-    [
-     "2026-12-18",
-     106.29000091552734
-    ],
-    [
-     "2026-12-21",
-     106.16000366210938
-    ],
-    [
-     "2026-12-22",
-     106.11000061035156
-    ],
-    [
-     "2026-12-23",
-     106.37000274658203
-    ],
-    [
-     "2026-12-24",
-     106.05999755859375
-    ],
-    [
-     "2026-12-28",
-     106.4000015258789
-    ],
-    [
-     "2026-12-29",
-     106.76100158691406
-    ]
-   ],
-   "source": "yahoo:DX-Y.NYB"
   }
  }
 }
